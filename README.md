@@ -1079,6 +1079,13 @@ orderedQuantity = vsota novih rezerviranih količin (največ H);  v prodaji = H 
 
 ## 10. Zgodovina sprememb
 
+Različice 0.1–0.5 sledijo razvojnim mejnikom aplikacije; specifikacija je bila v celoti zapisana po predlogi v različici 1.0.
+
 | Različica | Datum | Spremembe |
 |---|---|---|
-| 1.0 | 11. 12. 2026 | Prva različica specifikacije, skladna s stanjem aplikacije: prednaročila, beleženje in popravek žetve, ocene kmetij, statistika, zemljevid CARTO, dizajn sistem in slovenski / angleški jezik |
+| 0.1 | 24. 11. 2026 | Osnovni obseg: US-01–US-09 (registracija, prijava, profil kmetije, objava pridelkov, ponudba, zemljevid, prednaročilo, upravljanje in preklic naročil, obvestila). Zbirke `users`, `farms`, `products`, `orders`. Vsa besedila aplikacije v angleščini. |
+| 0.2 | 24. 11. 2026 | Dodane US-10 (beleženje manjše žetve), US-11 (odgovor na zmanjšano naročilo) in US-12 (prodaja že pobranega pridelka). Novo stanje naročila »Zmanjšano« (8.4), algoritem razdelitve žetve (8.5), polja `plannedQuantity`, `harvested`, `originalQuantity`, posodobljena varnostna pravila. |
+| 0.3 | 24. 11. 2026 | Dodane US-13 (popravek žetve), US-14 (ocena kmetije, zbirka `reviews`, algoritem 8.6) in US-15 (statistika). US-06: zemljevid s ploščicami CARTO, predogledom kmetije in filtrom po kategoriji; prikaz enega sveta pri največji pomanjšavi. Nov zunanji vmesnik CARTO s ključem API (7.3). |
+| 0.4 | 30. 11. 2026 | Nov dizajn sistem (pisava Inter, modra barvna paleta, lestvica razmikov 4–32 dp). NFR-08: kontrast besedila ≥ 4,5 : 1, dotikalne površine ≥ 48 dp, stanje naročila ni prikazano samo z barvo. Pisava Google Fonts (7.4). |
+| 0.5 | 9. 12. 2026 | Dodana US-16 (jezik): slovenščina je privzeta, angleščina na voljo na prijavi in v profilu. NFR-10 (lokalizacija). |
+| 1.0 | 11. 12. 2026 | Specifikacija po predlogi za oddajo: uvod, 16 zgodb s scenariji, nefunkcionalne zahteve, skice zaslonov, arhitektura C4, podatkovni model, zunanji vmesniki, sekvenčni diagrami, sledljivost; PDF. |
