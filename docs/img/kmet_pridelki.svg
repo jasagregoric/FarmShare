@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Pridelki</text>
+  <rect x="16" y="72" width="328" height="74" rx="16" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="30.0" y="106" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">4</text>
+  <text x="30.0" y="126" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">v ponudbi</text>
+  <text x="139.33333333333331" y="106" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">2</text>
+  <text x="139.33333333333331" y="126" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">novih naročil</text>
+  <text x="248.66666666666666" y="106" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">312,50 €</text>
+  <text x="248.66666666666666" y="126" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">aktivna naročila</text>
+  <rect x="16" y="158" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="170" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="170" x2="104" y2="246" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="170" x2="28" y2="246" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="184" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Krompir</text>
+  <text x="332" y="184" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">0,90 € / kg</text>
+  <text x="116" y="202" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Zelenjava</text>
+  <rect x="116" y="210" width="119.60000000000001" height="20" rx="10" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="start">Žetev: 15. 6. 2027</text>
+  <rect x="116" y="240" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="240" width="155.51999999999998" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="260" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 60 / 100 kg · na voljo 40 kg</text>
+  <rect x="16" y="280" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="292" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="292" x2="104" y2="368" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="292" x2="28" y2="368" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Čebula</text>
+  <text x="332" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">1,10 € / kg</text>
+  <text x="116" y="324" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Zelenjava</text>
+  <rect x="116" y="332" width="107.2" height="20" rx="10" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="346" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#166534" text-anchor="start">● Na voljo takoj</text>
+  <rect x="116" y="362" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="362" width="64.8" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="382" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 30 / 100 kg · na voljo 70 kg</text>
+  <rect x="16" y="402" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="414" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="414" x2="104" y2="490" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="414" x2="28" y2="490" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="428" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Bučke</text>
+  <text x="332" y="428" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">1,50 € / kg</text>
+  <text x="116" y="446" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Zelenjava</text>
+  <rect x="116" y="454" width="119.60000000000001" height="20" rx="10" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="468" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="start">Žetev: 20. 7. 2027</text>
+  <rect x="116" y="484" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="484" width="10.8" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="504" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 2 / 50 kg · na voljo 48 kg</text>
+  <rect x="214" y="610" width="130" height="48" rx="16" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="279.0" y="640" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">+ Dodaj pridelek</text>
+  <rect x="0" y="676" width="360" height="64" rx="0" fill="#fff" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="8.0" y="684" width="56" height="26" rx="13" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+  <circle cx="36.0" cy="697" r="7" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="36.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#1f2937" text-anchor="middle">Pridelki</text>
+  <circle cx="108.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="108.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Naročila</text>
+  <circle cx="180.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="180.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Statistika</text>
+  <circle cx="252.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="252.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Kmetija</text>
+  <circle cx="324.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="324.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Profil</text>
+</svg>

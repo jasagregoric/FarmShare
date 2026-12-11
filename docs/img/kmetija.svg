@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">←</text>
+  <text x="44" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Kmetija Novak</text>
+  <rect x="16" y="72" width="328" height="150" rx="18" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="32" y="104" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">🏡 Kmetija Novak</text>
+  <rect x="32" y="116" width="150" height="22" rx="11" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="40" y="131" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#1e40af" text-anchor="start">★ 4,6 · ocen: 8</text>
+  <text x="32" y="160" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#fff" text-anchor="start">Ekološka kmetija pod Pohorjem.</text>
+  <text x="32" y="178" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">📍 Zgornja vas 12, Slovenska Bistrica</text>
+  <rect x="32" y="188" width="100" height="26" rx="8" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="82" y="205" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#1e40af" text-anchor="middle">📞 Pokliči</text>
+  <rect x="140" y="188" width="130" height="26" rx="8" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="205" y="205" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#1e40af" text-anchor="middle">📍 Navodila za pot</text>
+  <rect x="16.0" y="234" width="164.0" height="40" rx="10" fill="#dbeafe" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="98.0" y="259.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">Ponudba</text>
+  <rect x="180.0" y="234" width="164.0" height="40" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="262.0" y="259.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937" text-anchor="middle">Ocene (8)</text>
+  <rect x="16" y="284" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="296" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="296" x2="104" y2="372" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="296" x2="28" y2="372" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="310" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Krompir</text>
+  <text x="332" y="310" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">0,90 € / kg</text>
+  <text x="116" y="328" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Zelenjava</text>
+  <rect x="116" y="336" width="119.60000000000001" height="20" rx="10" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="start">Žetev: 15. 6. 2027</text>
+  <rect x="116" y="366" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="366" width="155.51999999999998" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 60 / 100 kg · na voljo 40 kg</text>
+  <rect x="16" y="406" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="418" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="418" x2="104" y2="494" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="418" x2="28" y2="494" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="432" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Čebula</text>
+  <text x="332" y="432" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">1,10 € / kg</text>
+  <text x="116" y="450" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Zelenjava</text>
+  <rect x="116" y="458" width="107.2" height="20" rx="10" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="472" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#166534" text-anchor="start">● Na voljo takoj</text>
+  <rect x="116" y="488" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="488" width="64.8" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="508" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 30 / 100 kg · na voljo 70 kg</text>
+</svg>

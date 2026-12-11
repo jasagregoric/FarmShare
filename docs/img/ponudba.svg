@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Ponudba</text>
+  <rect x="16" y="72" width="328" height="42" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="98.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">🔍  Išči pridelek ali kmetijo</text>
+  <rect x="16" y="124" width="35" height="28" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="33.5" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="middle">Vse</text>
+  <rect x="57" y="124" width="77" height="28" rx="8" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="95.5" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="middle">Zelenjava</text>
+  <rect x="140" y="124" width="49" height="28" rx="8" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="164.5" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="middle">Sadje</text>
+  <rect x="195" y="124" width="42" height="28" rx="8" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="216.0" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="middle">Meso</text>
+  <rect x="243" y="124" width="35" height="28" rx="8" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="260.5" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="middle">Med</text>
+  <text x="16" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Pridelkov: 12</text>
+  <rect x="248" y="158" width="96" height="26" rx="8" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="296" y="175" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="middle">📍 Najbližje</text>
+  <rect x="16" y="192" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="204" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="204" x2="104" y2="280" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="204" x2="28" y2="280" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="218" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Krompir</text>
+  <text x="332" y="218" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">0,90 € / kg</text>
+  <text x="116" y="236" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Kmetija Novak · ★ 4,6 (8) · 3,2 km</text>
+  <rect x="116" y="244" width="119.60000000000001" height="20" rx="10" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="start">Žetev: 15. 6. 2027</text>
+  <rect x="116" y="274" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="274" width="155.51999999999998" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="294" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 60 / 100 kg · na voljo 40 kg</text>
+  <rect x="16" y="314" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="326" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="326" x2="104" y2="402" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="326" x2="28" y2="402" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="340" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Jagode</text>
+  <text x="332" y="340" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">4,50 € / kg</text>
+  <text x="116" y="358" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Kmetija Kos · 7,9 km</text>
+  <rect x="116" y="366" width="107.2" height="20" rx="10" fill="#dcfce7" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="380" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#166534" text-anchor="start">● Na voljo takoj</text>
+  <rect x="116" y="396" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="396" width="75.6" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="416" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 14 / 40 kg · na voljo 26 kg</text>
+  <rect x="16" y="436" width="328" height="112" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="28" y="448" width="76" height="76" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="28" y1="448" x2="104" y2="524" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="104" y1="448" x2="28" y2="524" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="116" y="462" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Med</text>
+  <text x="332" y="462" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="end">9,00 € / kos</text>
+  <text x="116" y="480" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Čebelarstvo Lipa · 12 km</text>
+  <rect x="116" y="488" width="113.4" height="20" rx="10" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="122" y="502" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="start">Žetev: 1. 7. 2027</text>
+  <rect x="116" y="518" width="216" height="6" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="116" y="518" width="21.6" height="6" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="538" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 3 / 30 kos · na voljo 27 kos</text>
+  <rect x="0" y="676" width="360" height="64" rx="0" fill="#fff" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="17.0" y="684" width="56" height="26" rx="13" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+  <circle cx="45.0" cy="697" r="7" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="45.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#1f2937" text-anchor="middle">Ponudba</text>
+  <circle cx="135.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="135.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Zemljevid</text>
+  <circle cx="225.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="225.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Naročila</text>
+  <circle cx="315.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="315.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Profil</text>
+</svg>

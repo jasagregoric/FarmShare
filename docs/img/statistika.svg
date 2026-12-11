@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Statistika</text>
+  <rect x="16" y="72" width="328" height="74" rx="16" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="30.0" y="106" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">486,00 €</text>
+  <text x="30.0" y="126" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">prevzeto</text>
+  <text x="139.33333333333331" y="106" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">23</text>
+  <text x="139.33333333333331" y="126" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">naročil</text>
+  <text x="248.66666666666666" y="106" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="start">★ 4,6</text>
+  <text x="248.66666666666666" y="126" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#e5edff" text-anchor="start">ocena</text>
+  <rect x="16" y="158" width="328" height="250" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="28" y="182" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Prodaja po mesecih</text>
+  <text x="28" y="200" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">Vrednost naročil, oddanih v zadnjih 6 mesecih</text>
+  <rect x="28" y="212" width="8" height="8" rx="4" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <text x="40" y="220" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="start">Prevzeto</text>
+  <rect x="98" y="212" width="8" height="8" rx="4" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="110" y="220" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="start">Odprta naročila</text>
+  <rect x="60" y="358" width="20" height="20" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <text x="70" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">jul.</text>
+  <rect x="106" y="333" width="20" height="45" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <rect x="106" y="321" width="20" height="10" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="116" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">avg.</text>
+  <rect x="152" y="308" width="20" height="70" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <rect x="152" y="286" width="20" height="20" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="162" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">sep.</text>
+  <rect x="198" y="318" width="20" height="60" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <rect x="198" y="281" width="20" height="35" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="208" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">okt.</text>
+  <rect x="244" y="348" width="20" height="30" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <rect x="244" y="276" width="20" height="70" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="254" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">nov.</text>
+  <rect x="290" y="368" width="20" height="10" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <rect x="290" y="276" width="20" height="90" rx="3" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <text x="300" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">dec.</text>
+  <line x1="50" y1="378" x2="332" y2="378" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="16" y="420" width="328" height="150" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="28" y="444" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Najbolj naročeni pridelki</text>
+  <text x="28" y="470" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start">Krompir</text>
+  <text x="332" y="470" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="end">420 kg · 378,00 €</text>
+  <rect x="28" y="478" width="304" height="7" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="28" y="478" width="304.0" height="7" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <text x="28" y="504" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start">Jagode</text>
+  <text x="332" y="504" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="end">30 kg · 135,00 €</text>
+  <rect x="28" y="512" width="304" height="7" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="28" y="512" width="109.44" height="7" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <text x="28" y="538" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start">Med</text>
+  <text x="332" y="538" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="end">8 kos · 72,00 €</text>
+  <rect x="28" y="546" width="304" height="7" rx="3" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="28" y="546" width="57.76" height="7" rx="3" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+  <rect x="0" y="676" width="360" height="64" rx="0" fill="#fff" stroke="#9ca3af" stroke-width="1"/>
+  <circle cx="36.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="36.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Pridelki</text>
+  <circle cx="108.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="108.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Naročila</text>
+  <rect x="152.0" y="684" width="56" height="26" rx="13" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+  <circle cx="180.0" cy="697" r="7" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="180.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#1f2937" text-anchor="middle">Statistika</text>
+  <circle cx="252.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="252.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Kmetija</text>
+  <circle cx="324.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="324.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Profil</text>
+</svg>

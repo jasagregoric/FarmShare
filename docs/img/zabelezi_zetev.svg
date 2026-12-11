@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">←</text>
+  <text x="44" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Uredi pridelek</text>
+  <rect x="0" y="0" width="360" height="740" fill="#111827" opacity="0.35"/>
+  <rect x="24" y="150" width="312" height="420" rx="24" fill="#fff" stroke="none" stroke-width="1.5"/>
+  <text x="44" y="186" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2937" text-anchor="start">Zabeleži žetev – Krompir</text>
+  <rect x="44" y="204" width="131.0" height="64" rx="12" fill="#eff6ff" stroke="none" stroke-width="1.5"/>
+  <text x="56" y="226" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Predvideno</text>
+  <text x="56" y="252" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1e40af" text-anchor="start">2000 kg</text>
+  <rect x="185.0" y="204" width="131.0" height="64" rx="12" fill="#fef3c7" stroke="none" stroke-width="1.5"/>
+  <text x="197.0" y="226" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno</text>
+  <text x="197.0" y="252" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#92400e" text-anchor="start">2000 kg</text>
+  <rect x="44" y="284" width="272" height="48" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="58" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2937" text-anchor="start">🌱  1800</text>
+  <text x="302" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="end">kg</text>
+  <text x="44" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">ⓘ Če je pridelka manj, kot je bilo naročeno, se</text>
+  <text x="44" y="366" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">najprej zmanjšajo najnovejša naročila in ti kupci</text>
+  <text x="44" y="382" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">so vprašani, ali manjšo količino še želijo.</text>
+  <text x="210" y="468" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">Prekliči</text>
+  <text x="290" y="468" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">Shrani</text>
+</svg>

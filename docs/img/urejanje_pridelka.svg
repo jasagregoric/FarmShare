@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">←</text>
+  <text x="44" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Uredi pridelek</text>
+  <rect x="16" y="72" width="328" height="96" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="16" y1="72" x2="344" y2="168" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="344" y1="72" x2="16" y2="168" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="180.0" y="124.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="middle">fotografija pridelka</text>
+  <rect x="16.0" y="174" width="160.0" height="36" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="96.0" y="197.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">📷 Fotografiraj</text>
+  <rect x="184.0" y="174" width="160.0" height="36" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="264.0" y="197.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">Iz galerije</text>
+  <rect x="16" y="220" width="328" height="40" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="28" y="246" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Podatki</text>
+  <rect x="16" y="266" width="328" height="38" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="290.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Ime pridelka</text>
+  <rect x="16" y="314" width="328" height="38" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="338.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Kategorija ▾</text>
+  <rect x="16" y="362" width="328" height="38" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="386.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Cena (€)              |   Enota ▾</text>
+  <rect x="16" y="410" width="328" height="40" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="28" y="436" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Količina in žetev</text>
+  <rect x="16" y="456" width="328" height="36" rx="12" fill="#eff6ff" stroke="none" stroke-width="1.5"/>
+  <text x="28" y="478.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="start">Že pobrano – prodaj takoj                        ◯━</text>
+  <rect x="16" y="502" width="328" height="38" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="526.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Skupna količina za prednaročilo</text>
+  <rect x="16" y="550" width="328" height="38" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="574.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">📅  Predviden datum žetve / prevzema</text>
+  <rect x="16" y="598" width="328" height="30" rx="12" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="28" y="617.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="start">ⓘ  Kupci so že naročili 720 kg …</text>
+  <rect x="16" y="638" width="328" height="36" rx="10" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+  <text x="180.0" y="661" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">🌱  Zabeleži žetev</text>
+  <rect x="16" y="680" width="328" height="36" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="180.0" y="703.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Shrani</text>
+</svg>

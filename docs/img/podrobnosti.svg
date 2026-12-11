@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">←</text>
+  <text x="44" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Krompir</text>
+  <rect x="16" y="72" width="328" height="170" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="16" y1="72" x2="344" y2="242" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="344" y1="72" x2="16" y2="242" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="180.0" y="161.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="middle">fotografija</text>
+  <text x="16" y="268" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" fill="#1f2937" text-anchor="start">Krompir</text>
+  <text x="16" y="288" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#2563eb" text-anchor="start">0,90 € / kg</text>
+  <rect x="16" y="300" width="230" height="36" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="131.0" y="323.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">🏡  Kmetija Novak · ★ 4,6 (8)</text>
+  <rect x="16" y="346" width="328" height="40" rx="12" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <text x="28" y="370.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#1f2937" text-anchor="start">📅  Zelenjava · predviden prevzem 15. 6. 2027</text>
+  <rect x="16" y="396" width="328" height="78" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="28" y="422" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Razpoložljivost</text>
+  <text x="28" y="440" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start"></text>
+  <text x="28" y="458" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Naročeno 720 / 1000 kg · na voljo 280 kg</text>
+  <rect x="28" y="432" width="304" height="8" rx="4" fill="#f3f4f6" stroke="none" stroke-width="1.5"/>
+  <rect x="28" y="432" width="218.88" height="8" rx="4" fill="#d97706" stroke="none" stroke-width="1.5"/>
+  <rect x="16" y="484" width="328" height="40" rx="14" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="28" y="510" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Prednaročilo</text>
+  <rect x="16" y="530" width="328" height="40" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="555.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Količina (kg)</text>
+  <rect x="16" y="580" width="328" height="40" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="605.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Opomba za kmeta (neobvezno)</text>
+  <text x="344" y="638" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937" text-anchor="end">Skupaj: 18,00 €</text>
+  <rect x="16" y="648" width="328" height="44" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="180.0" y="675.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Oddaj prednaročilo</text>
+</svg>

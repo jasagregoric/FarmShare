@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect x="1" y="1" width="358" height="738" rx="28" fill="#f8f9fb" stroke="#1f2937" stroke-width="2"/>
+  <text x="16" y="18" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">9:41</text>
+  <text x="16" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2937" text-anchor="start">Moja kmetija</text>
+  <text x="16" y="85" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Te podatke vidijo kupci na strani kmetije in na zemljevidu.</text>
+  <rect x="16" y="92" width="328" height="44" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="119.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Ime kmetije</text>
+  <rect x="16" y="146" width="328" height="64" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="183.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Opis kmetije</text>
+  <rect x="16" y="220" width="328" height="44" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="247.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Telefon</text>
+  <rect x="16" y="274" width="328" height="44" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="30" y="301.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Naslov</text>
+  <text x="16" y="344" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start">Lokacija na zemljevidu</text>
+  <text x="16" y="367" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Lokacija: 46.39021, 15.57322</text>
+  <rect x="16.0" y="374" width="160.0" height="40" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="96.0" y="399.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">◎ Trenutna lokacija</text>
+  <rect x="184.0" y="374" width="160.0" height="40" rx="10" fill="#fff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="264.0" y="399.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">Iz naslova</text>
+  <rect x="16" y="424" width="328" height="44" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="180.0" y="451.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Shrani</text>
+  <rect x="0" y="676" width="360" height="64" rx="0" fill="#fff" stroke="#9ca3af" stroke-width="1"/>
+  <circle cx="36.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="36.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Pridelki</text>
+  <circle cx="108.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="108.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Naročila</text>
+  <circle cx="180.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="180.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Statistika</text>
+  <rect x="224.0" y="684" width="56" height="26" rx="13" fill="#dbeafe" stroke="none" stroke-width="1.5"/>
+  <circle cx="252.0" cy="697" r="7" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="252.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#1f2937" text-anchor="middle">Kmetija</text>
+  <circle cx="324.0" cy="697" r="7" fill="none" stroke="#6b7280" stroke-width="1.6"/>
+  <text x="324.0" y="726" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" fill="#6b7280" text-anchor="middle">Profil</text>
+</svg>
