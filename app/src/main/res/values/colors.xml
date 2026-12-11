@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Color tokens – "Premium" design system (Apple-inspired).
+  Base tokens: primary #3B82F6, secondary #8B5CF6, success #16A34A, warning #D97706,
+  danger #DC2626, surface #FFFFFF, text #111827.
+
+  Accessibility (WCAG 2.2 AA, 4.5:1 for text): #3B82F6, #16A34A and #D97706 are below
+  4.5:1 on white, so they are used only for non-text accents (icons, indicators, focus,
+  chart marks). Text and filled buttons use the darker "*_text" / primary shades, and
+  badges use a light container with dark text (all ≥ 5:1).
+-->
+<resources>
+    <!-- Primary (blue) -->
+    <color name="primary_accent">#3B82F6</color>        <!-- brand accent, non-text only -->
+    <color name="primary">#2563EB</color>               <!-- buttons, links, prices: 5.2:1 on white -->
+    <color name="primary_strong">#1D4ED8</color>        <!-- pressed / gradient end -->
+    <color name="primary_container">#EFF6FF</color>
+    <color name="primary_container_strong">#DBEAFE</color>
+    <color name="on_primary_container">#1E40AF</color> <!-- 7.2:1 on #DBEAFE -->
+
+    <!-- Secondary (violet) -->
+    <color name="secondary">#8B5CF6</color>
+    <color name="secondary_container">#EDE9FE</color>
+    <color name="secondary_text">#6D28D9</color>        <!-- 6.0:1 on #EDE9FE -->
+
+    <!-- Status -->
+    <color name="success">#16A34A</color>
+    <color name="success_container">#DCFCE7</color>
+    <color name="success_text">#166534</color>          <!-- 6.5:1 on #DCFCE7 -->
+    <color name="warning">#D97706</color>
+    <color name="warning_container">#FEF3C7</color>
+    <color name="warning_text">#92400E</color>          <!-- 6.4:1 on #FEF3C7 -->
+    <color name="danger">#DC2626</color>                <!-- 4.8:1 on white -->
+    <color name="danger_container">#FEE2E2</color>
+    <color name="danger_text">#991B1B</color>           <!-- 6.8:1 on #FEE2E2 -->
+
+    <!-- Neutrals -->
+    <color name="background">#F5F5F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#F2FFFFFF</color>          <!-- secondary text on the blue header -->
+    <color name="surface_variant">#F3F4F6</color>
+    <color name="outline">#E5E7EB</color>
+    <color name="outline_strong">#D1D5DB</color>
+    <color name="text_primary">#111827</color>         <!-- 17.7:1 -->
+    <color name="text_secondary">#4B5563</color>       <!-- 7.6:1; ≥ 6.9:1 on the background -->
+    <color name="neutral_text">#374151</color>         <!-- 9.4:1 on #F3F4F6 -->
+
+    <!-- Ratings -->
+    <color name="star">#F59E0B</color>                  <!-- rating bar (non-text) -->
+    <color name="star_text">#B45309</color>             <!-- stars written as text: 5.0:1 -->
+
+    <!-- Chart series (checked for color-blind separation: ΔE ≥ 29) -->
+    <color name="chart_done">#2563EB</color>
+    <color name="chart_open">#D97706</color>
+</resources>

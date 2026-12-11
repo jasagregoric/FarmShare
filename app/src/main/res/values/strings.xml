@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FarmShare</string>
+    <string name="tagline">Local produce, ordered before the harvest</string>
+
+    <!-- Login and registration -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="password_min">Password (at least 6 characters)</string>
+    <string name="password_repeat">Repeat password</string>
+    <string name="login">Log in</string>
+    <string name="logout">Log out</string>
+    <string name="register">Sign up</string>
+    <string name="no_account">No account yet? Sign up</string>
+    <string name="registered">Your account has been created.</string>
+    <string name="i_am">I am a:</string>
+    <string name="role_buyer">Buyer</string>
+    <string name="role_farmer">Farmer</string>
+    <string name="role_value">Role: %1$s</string>
+    <string name="full_name">Full name</string>
+    <string name="phone">Phone</string>
+
+    <!-- Navigation -->
+    <string name="nav_browse">Browse</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_my_products">Products</string>
+    <string name="nav_farm">Farm</string>
+    <string name="my_orders">My orders</string>
+    <string name="received_orders">Received orders</string>
+    <string name="my_farm">My farm</string>
+
+    <!-- Browse -->
+    <string name="search_hint">Search for a product or farm</string>
+    <string name="all">All</string>
+    <string name="sort_nearest">Nearest</string>
+    <string name="products_count">Products: %1$d</string>
+    <string name="no_products">No products match your search.</string>
+    <string name="price_per_unit">%1$s / %2$s</string>
+    <string name="harvest_date_value">Harvest: %1$s</string>
+    <string name="available_now_value">Available now · harvested %1$s</string>
+    <string name="ordered_available">Ordered %1$s / %2$s · %3$s available</string>
+    <string name="product_image">Product photo</string>
+
+    <!-- Map and location -->
+    <string name="map_hint">Loading farms …</string>
+    <string name="map_farms_count">%1$d farms · tap a pin</string>
+    <string name="my_location">My location</string>
+    <string name="location_denied">Without location permission, distances are not available.</string>
+    <string name="location_unavailable">Your location can\'t be determined right now. Is GPS turned on?</string>
+    <string name="navigate">Directions</string>
+    <string name="no_maps_app">There is no maps app on this phone.</string>
+
+    <!-- Product details and ordering -->
+    <string name="product_details">Product</string>
+    <string name="product_info">Category: %1$s\nExpected pickup (harvest): %2$s</string>
+    <string name="product_info_harvested">Category: %1$s\nAlready harvested (%2$s) – available for pickup now</string>
+    <string name="planned_harvested_value">Planned %1$s · harvested %2$s</string>
+    <string name="availability">Availability</string>
+    <string name="preorder">Pre-order</string>
+    <string name="order_now_section">Order for pickup</string>
+    <string name="badge_available_now">● Available now</string>
+    <string name="badge_preorder">Pre-order · before harvest</string>
+    <string name="section_photo">Photo</string>
+    <string name="section_details">Details</string>
+    <string name="section_quantity">Quantity and harvest</string>
+    <string name="planned">Planned</string>
+    <string name="ordered">Ordered</string>
+    <string name="record_harvest_explain">If you harvested less than was ordered, the most recent orders are reduced first and those buyers are asked whether they still want the smaller quantity. Anything above the orders goes on sale right away.</string>
+    <string name="quantity">Quantity</string>
+    <string name="quantity_unit">Quantity (%1$s)</string>
+    <string name="note_optional">Note for the farmer (optional)</string>
+    <string name="total_value">Total: %1$s</string>
+    <string name="place_preorder">Place pre-order</string>
+    <string name="place_order_now">Order now</string>
+    <string name="sold_out">Sold out</string>
+    <string name="confirm_order_title">Confirm order</string>
+    <string name="confirm_order_msg">%1$s – %2$s\nTotal: %3$s\nExpected pickup: %4$s\n\nPayment on pickup at the farm.</string>
+    <string name="confirm_order_now_msg">%1$s – %2$s\nTotal: %3$s\nAlready harvested – you can pick it up now.\n\nPayment on pickup at the farm.</string>
+    <string name="order_placed_title">Order placed</string>
+    <string name="order_placed_msg">The farmer will confirm your order. We\'ll let you know about any changes with a notification.</string>
+    <string name="product_missing">This product no longer exists.</string>
+
+    <!-- Farm (buyer view) -->
+    <string name="farm">Farm</string>
+    <string name="farm_offer">Farm\'s offer</string>
+    <string name="farm_missing">The farm could not be loaded.</string>
+    <string name="call">Call</string>
+
+    <!-- Orders -->
+    <string name="filter_active">Active</string>
+    <string name="filter_all">All</string>
+    <string name="no_orders">No orders.</string>
+    <string name="no_orders_buyer">You have no orders yet. Find products on the Browse tab.</string>
+    <string name="orders_summary">Active orders: %1$d · value %2$s</string>
+    <string name="buyer_value">Buyer: %1$s</string>
+    <string name="farm_value">Farm: %1$s</string>
+    <string name="order_dates">Placed %1$s · pickup %2$s</string>
+    <string name="amount_reduced">%1$s (ordered %2$s) · %3$s</string>
+    <string name="reduced_info">Reduced from %1$s because the harvest was smaller than expected.</string>
+    <string name="waiting_for_buyer">Waiting for the buyer to accept the reduced quantity.</string>
+    <string name="confirm_status">Change order \"%1$s\" to \"%2$s\"?</string>
+    <string name="confirm_accept_reduced">Accept %1$s of \"%2$s\" instead of the %3$s you ordered?</string>
+    <string name="confirm_decline_reduced">Decline the reduced order for \"%1$s\"? It will be cancelled and the quantity goes back on sale.</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_ready">Ready</string>
+    <string name="action_picked_up">Picked up</string>
+    <string name="action_cancel">Cancel order</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+
+    <!-- Farmer: products -->
+    <string name="stat_products">on offer</string>
+    <string name="stat_new_orders">new orders</string>
+    <string name="stat_value">active orders</string>
+    <string name="no_my_products">You haven\'t published any products yet. Add your first one with the button below.</string>
+    <string name="add_product">Add product</string>
+    <string name="new_product">New product</string>
+    <string name="edit_product">Edit product</string>
+    <string name="take_photo">Take photo</string>
+    <string name="from_gallery">From gallery</string>
+    <string name="no_camera">The camera is not available.</string>
+    <string name="product_name">Product name</string>
+    <string name="category">Category</string>
+    <string name="description">Description</string>
+    <string name="price_eur">Price (€)</string>
+    <string name="unit">Unit</string>
+    <string name="total_quantity">Total quantity for pre-order</string>
+    <string name="quantity_for_sale">Quantity for sale</string>
+    <string name="harvest_date">Expected harvest / pickup date</string>
+    <string name="harvested_date">Harvest date</string>
+    <string name="already_harvested">Already harvested – sell it now</string>
+    <string name="already_harvested_hint">Buyers can order it right away for pickup, instead of pre-ordering it.</string>
+    <string name="already_ordered_info">Buyers have already ordered %1$s. You can\'t lower the total quantity below that – if the harvest was smaller, use \"Record harvest\".</string>
+    <string name="harvested_info">Harvested: %1$s (planned %2$s). Already ordered: %3$s. Whatever is left is on sale now.</string>
+    <string name="harvested_info_simple">Harvested product – on sale now. Already ordered: %1$s.</string>
+    <string name="publish">Publish product</string>
+    <string name="product_published">The product has been published.</string>
+    <string name="remove_from_offer">Remove from offer</string>
+    <string name="remove_confirm">Buyers will no longer see this product. Existing orders stay valid.</string>
+
+    <!-- Farmer: record harvest -->
+    <string name="record_harvest">Record harvest</string>
+    <string name="harvested_quantity_unit">Harvested quantity (%1$s)</string>
+    <string name="confirm_shortfall">You harvested %1$s less than was ordered. The most recent orders will be reduced or rejected. Continue?</string>
+    <string name="harvest_recorded_title">Harvest recorded</string>
+    <string name="harvest_recorded_ok">All orders can be fulfilled. %1$s is now on sale.</string>
+    <string name="harvest_recorded_short">You were %1$s short.\nReduced orders (buyer asked to accept): %2$d\nRejected orders (nothing left): %3$d</string>
+
+    <!-- Farmer: farm -->
+    <string name="farm_profile_hint">Buyers see this information on your farm page and on the map.</string>
+    <string name="farm_name">Farm name</string>
+    <string name="farm_description">Farm description</string>
+    <string name="address">Address</string>
+    <string name="farm_location">Location on the map</string>
+    <string name="location_value">Location: %1$s</string>
+    <string name="location_not_set">Location not set – your farm won\'t be shown on the map.</string>
+    <string name="location_recommended">Tip: set a location so buyers can find you on the map.</string>
+    <string name="use_current_location">Current location</string>
+    <string name="from_address">From address</string>
+    <string name="address_not_found">The address could not be found.</string>
+
+    <!-- Notifications -->
+    <string name="channel_orders">Orders</string>
+    <string name="channel_orders_desc">New orders and order status changes</string>
+    <string name="notif_new_order">New order</string>
+    <string name="notif_order_cancelled">Order cancelled</string>
+    <string name="notif_order_cancelled_text">%1$s cancelled the order: %2$s, %3$s</string>
+    <string name="notif_reduced_accepted">Reduced order accepted</string>
+    <string name="notif_reduced_accepted_text">%1$s still wants %2$s of %3$s</string>
+    <string name="notif_order_reduced">%1$s: smaller harvest</string>
+    <string name="notif_order_reduced_text">%1$s can only offer you %2$s instead of %3$s. Open the app to accept or decline.</string>
+
+    <!-- Ratings -->
+    <string name="rate_farm">Rate farm</string>
+    <string name="rate_farm_title">Rate %1$s</string>
+    <string name="rate_farm_subtitle">How was your order of %1$s?</string>
+    <string-array name="rating_labels">
+        <item>Tap a star to rate</item>
+        <item>Poor</item>
+        <item>Fair</item>
+        <item>Good</item>
+        <item>Very good</item>
+        <item>Excellent!</item>
+    </string-array>
+    <string name="review_comment_hint">Comment (optional)</string>
+    <string name="review_submit">Send rating</string>
+    <string name="review_thanks">Thanks for your rating!</string>
+    <string name="your_rating">Your rating: %1$s</string>
+    <string name="buyer_rating">Buyer\'s rating: %1$s</string>
+    <string name="rating_value">%1$s (%2$d)</string>
+    <string name="rating_value_long">★ %1$s · %2$d reviews</string>
+    <string name="rating_none">No reviews yet</string>
+    <string name="tab_offer">Offer</string>
+    <string name="tab_reviews">Reviews (%1$d)</string>
+    <string name="no_reviews">No reviews yet. Buyers can rate the farm after picking up an order.</string>
+    <string name="review_meta">%1$s · %2$s</string>
+    <string name="review_product">Ordered: %1$s</string>
+
+    <!-- Harvest correction -->
+    <string name="correct_harvest">Correct harvest</string>
+    <string name="harvest_corrected_title">Harvest corrected</string>
+    <string name="harvest_restored">%1$d order(s) got their quantity back.\n%2$s is now on sale.</string>
+
+    <!-- Statistics -->
+    <string name="nav_stats">Stats</string>
+    <string name="stats_title">Statistics</string>
+    <string name="stat_sold">picked up</string>
+    <string name="stat_orders_total">orders</string>
+    <string name="stat_rating">rating</string>
+    <string name="sales_by_month">Sales by month</string>
+    <string name="sales_by_month_hint">Value of orders placed in each of the last 6 months</string>
+    <string name="legend_picked_up">Picked up</string>
+    <string name="legend_open">Open orders</string>
+    <string name="top_products">Most ordered products</string>
+    <string name="top_products_hint">By order value, without cancelled and rejected orders</string>
+    <string name="top_product_value">%1$s · %2$s</string>
+    <string name="no_stats">No orders yet – statistics appear once buyers start ordering.</string>
+    <string name="chart_description">Bar chart of order value per month</string>
+
+    <!-- Map -->
+    <string name="map_open_farm">Open farm</string>
+    <string name="map_products_count">%1$d on offer</string>
+    <string name="map_available_now">%1$d available now</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="close">Close</string>
+
+    <!-- Language (names are always written in their own language) -->
+    <string name="language">Language</string>
+    <string name="language_sl" translatable="false">Slovenščina</string>
+    <string name="language_en" translatable="false">English</string>
+
+    <!-- Order statuses -->
+    <string name="status_placed">Placed</string>
+    <string name="status_confirmed">Confirmed</string>
+    <string name="status_reduced">Reduced – reply needed</string>
+    <string name="status_ready">Ready for pickup</string>
+    <string name="status_picked_up">Picked up</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- Messages on orders after a smaller harvest -->
+    <string name="msg_reduced">The harvest was smaller than expected. The farmer can only offer you %1$s instead of %2$s. Do you still want it?</string>
+    <string name="msg_rejected_shortage">The harvest was smaller than expected, so there is nothing left for this order. Sorry!</string>
+    <string name="default_farm_name">%1$s\'s farm</string>
+    <string name="chart_month_desc">%1$s: %2$s picked up, %3$s open</string>
+
+    <!-- General -->
+    <string name="save">Save</string>
+    <string name="saved">Saved.</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+
+    <!-- Errors -->
+    <string name="err_required">Required field</string>
+    <string name="err_email">Invalid email address</string>
+    <string name="err_password_short">The password must be at least 6 characters long</string>
+    <string name="err_password_match">The passwords don\'t match</string>
+    <string name="err_login">Login failed.</string>
+    <string name="err_price">Enter a valid price</string>
+    <string name="err_quantity">Enter a valid quantity</string>
+    <string name="err_too_much">Only %1$s left.</string>
+    <string name="err_less_than_ordered">Can\'t be less than the %1$s already ordered.</string>
+    <string name="err_generic">Something went wrong.</string>
+    <string name="err_not_signed_in">No user is signed in.</string>
+    <string name="err_negative_quantity">The quantity can\'t be negative.</string>
+    <string name="err_not_your_product">This is not your product.</string>
+    <string name="err_not_on_offer">The product is no longer on offer.</string>
+    <string name="err_order_gone">The order no longer exists.</string>
+    <string name="err_not_your_order">This is not your order.</string>
+    <string name="err_farm_gone">The farm no longer exists.</string>
+    <string name="err_rating_range">Choose between 1 and 5 stars.</string>
+    <string name="err_rate_after_pickup">You can rate the farm once you have picked up the order.</string>
+    <string name="err_already_rated">You have already rated this order.</string>
+    <string name="err_image">The image could not be read.</string>
+    <string name="err_rules">Permission denied. Publish the updated firestore.rules in the Firebase console (Firestore Database → Rules) and try again.</string>
+</resources>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_4"
+        android:layout_marginTop="@dimen/space_1"
+        android:background="@drawable/bg_hero"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:padding="@dimen/space_4">
+
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="@dimen/space_3"
+            android:gravity="center_vertical"
+            android:textAppearance="?attr/textAppearanceHeadlineSmall"
+            android:textColor="@color/white"
+            android:fontFamily="@font/inter_semibold"
+            android:textFontWeight="600"
+            app:drawableStartCompat="@drawable/ic_farm"
+            app:drawableTint="@color/white" />
+
+        <TextView
+            android:id="@+id/rating"
+            style="@style/FarmShare.Badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:backgroundTint="@color/white"
+            android:textColor="@color/on_primary_container" />
+
+        <TextView
+            android:id="@+id/description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:drawablePadding="@dimen/space_2"
+            android:gravity="center_vertical"
+            android:textColor="@color/white_70"
+            app:drawableStartCompat="@drawable/ic_location"
+            app:drawableTint="@color/white_70" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCall"
+                style="@style/FarmShare.Button.Icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:text="@string/call"
+                android:textColor="@color/on_primary_container"
+                app:icon="@drawable/ic_phone"
+                app:iconTint="@color/on_primary_container" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNavigate"
+                style="@style/FarmShare.Button.Icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_2"
+                android:backgroundTint="@color/white"
+                android:text="@string/navigate"
+                android:textColor="@color/on_primary_container"
+                app:icon="@drawable/ic_location"
+                app:iconTint="@color/on_primary_container" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Offer / Reviews -->
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_4"
+        android:layout_marginTop="@dimen/space_4"
+        android:layout_marginBottom="@dimen/space_1"
+        app:checkedButton="@id/tabOffer"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tabOffer"
+            style="@style/FarmShare.Button.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/tab_offer" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tabReviews"
+            style="@style/FarmShare.Button.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/tab_reviews" />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/space_3" />
+
+        <TextView
+            android:id="@+id/emptyReviews"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:drawablePadding="@dimen/space_3"
+            android:gravity="center"
+            android:padding="@dimen/space_6"
+            android:text="@string/no_reviews"
+            android:textColor="@color/text_secondary"
+            android:visibility="gone"
+            app:drawableTint="@color/outline_strong"
+            app:drawableTopCompat="@drawable/ic_star_large" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,90 @@
+rules_version = '2';
+
+// Security rules for Cloud Firestore (FarmShare).
+// In the Firebase console: Firestore Database -> Rules -> paste this content -> Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function changedKeys() { return request.resource.data.diff(resource.data).affectedKeys(); }
+    function changedOnly(keys) { return changedKeys().hasOnly(keys); }
+
+    // Picked-up status, also the old Slovenian value.
+    function isPickedUp(status) { return status in ['PICKED_UP', 'PREVZETO']; }
+
+    // Users: any signed-in user can read profiles (the farmer sees the buyer's name), only the owner can edit.
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow create, update: if isOwner(uid);
+    }
+
+    // Farms: readable by all signed-in users, editable only by their farmer – except the
+    // rating fields, which only change together with a new review (see /reviews).
+    match /farms/{uid} {
+      function ratingFields() { return ['ratingSum', 'ratingCount', 'lastReviewId']; }
+
+      // A buyer adds exactly one rating, created in the same transaction as the review it belongs to.
+      function isNewRating(farmId) {
+        let reviewId = request.resource.data.lastReviewId;
+        let review = getAfter(/databases/$(database)/documents/reviews/$(reviewId)).data;
+        return signedIn()
+          && changedOnly(ratingFields())
+          && !exists(/databases/$(database)/documents/reviews/$(reviewId))
+          && review.farmId == farmId
+          && review.buyerId == request.auth.uid
+          && request.resource.data.ratingCount == resource.data.get('ratingCount', 0) + 1
+          && request.resource.data.ratingSum == resource.data.get('ratingSum', 0) + review.rating;
+      }
+
+      allow read: if signedIn();
+      allow create: if isOwner(uid) && !request.resource.data.keys().hasAny(ratingFields());
+      allow update: if (isOwner(uid) && !changedKeys().hasAny(ratingFields())) || isNewRating(uid);
+    }
+
+    // Products: the farmer edits their own; a buyer may (in an order transaction)
+    // change only the orderedQuantity field.
+    match /products/{productId} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.farmId == request.auth.uid;
+      allow update: if signedIn() && (
+        resource.data.farmId == request.auth.uid ||
+        changedOnly(['orderedQuantity'])
+      );
+      allow delete: if signedIn() && resource.data.farmId == request.auth.uid;
+    }
+
+    // Orders: visible to the buyer and the farmer; the buyer creates it.
+    // The buyer may change the status, and rate a picked-up order once.
+    // The farmer may also change the quantity when recording or correcting a harvest.
+    match /orders/{orderId} {
+      allow read: if signedIn() &&
+        (resource.data.buyerId == request.auth.uid || resource.data.farmId == request.auth.uid);
+      allow create: if signedIn() && request.resource.data.buyerId == request.auth.uid;
+      allow update: if signedIn() && (
+        (resource.data.buyerId == request.auth.uid && changedOnly(['status', 'updatedAt'])) ||
+        (resource.data.buyerId == request.auth.uid && changedOnly(['rating'])
+          && isPickedUp(resource.data.status)
+          && !('rating' in resource.data)
+          && existsAfter(/databases/$(database)/documents/reviews/$(orderId))) ||
+        (resource.data.farmId == request.auth.uid &&
+          changedOnly(['status', 'updatedAt', 'quantity', 'originalQuantity', 'totalPrice', 'farmerMessage']))
+      );
+    }
+
+    // Reviews: ID = order ID, so every order can be reviewed only once, and only by its
+    // buyer after pickup. Reviews can't be edited or deleted (the farm's average depends on them).
+    match /reviews/{orderId} {
+      function order() { return get(/databases/$(database)/documents/orders/$(orderId)).data; }
+
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.buyerId == request.auth.uid
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+        && order().buyerId == request.auth.uid
+        && order().farmId == request.resource.data.farmId
+        && isPickedUp(order().status);
+    }
+  }
+}

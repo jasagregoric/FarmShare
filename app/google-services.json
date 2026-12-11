@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "43784520798",
+    "project_id": "farmshare-aab99",
+    "storage_bucket": "farmshare-aab99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43784520798:android:5c91ca09b67d204a8f60cf",
+        "android_client_info": {
+          "package_name": "si.farmshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC34bztVf6hcyvXnXbyjrGeKfNG7X4Bqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

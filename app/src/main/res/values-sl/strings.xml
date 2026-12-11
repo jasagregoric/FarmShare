@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovenščina – privzeti jezik aplikacije (angleščina je v values/strings.xml). -->
+<resources>
+    <string name="tagline">Lokalni pridelki, naročeni še pred žetvijo</string>
+
+    <!-- Prijava in registracija -->
+    <string name="email">E-pošta</string>
+    <string name="password">Geslo</string>
+    <string name="password_min">Geslo (vsaj 6 znakov)</string>
+    <string name="password_repeat">Ponovi geslo</string>
+    <string name="login">Prijava</string>
+    <string name="logout">Odjava</string>
+    <string name="register">Registracija</string>
+    <string name="no_account">Nimaš računa? Registriraj se</string>
+    <string name="registered">Račun je ustvarjen.</string>
+    <string name="i_am">Sem:</string>
+    <string name="role_buyer">Kupec</string>
+    <string name="role_farmer">Kmet</string>
+    <string name="role_value">Vloga: %1$s</string>
+    <string name="full_name">Ime in priimek</string>
+    <string name="phone">Telefon</string>
+
+    <!-- Navigacija -->
+    <string name="nav_browse">Ponudba</string>
+    <string name="nav_map">Zemljevid</string>
+    <string name="nav_orders">Naročila</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_my_products">Pridelki</string>
+    <string name="nav_farm">Kmetija</string>
+    <string name="my_orders">Moja naročila</string>
+    <string name="received_orders">Prejeta naročila</string>
+    <string name="my_farm">Moja kmetija</string>
+
+    <!-- Ponudba -->
+    <string name="search_hint">Išči pridelek ali kmetijo</string>
+    <string name="all">Vse</string>
+    <string name="sort_nearest">Najbližje</string>
+    <string name="products_count">Pridelkov: %1$d</string>
+    <string name="no_products">Ni pridelkov, ki ustrezajo iskanju.</string>
+    <string name="price_per_unit">%1$s / %2$s</string>
+    <string name="harvest_date_value">Žetev: %1$s</string>
+    <string name="available_now_value">Na voljo takoj · pobrano %1$s</string>
+    <string name="ordered_available">Naročeno %1$s / %2$s · na voljo %3$s</string>
+    <string name="product_image">Slika pridelka</string>
+
+    <!-- Zemljevid in lokacija -->
+    <string name="map_hint">Nalagam kmetije …</string>
+    <string name="map_farms_count">Kmetij: %1$d · tapni oznako</string>
+    <string name="my_location">Moja lokacija</string>
+    <string name="location_denied">Brez dovoljenja za lokacijo razdalje niso na voljo.</string>
+    <string name="location_unavailable">Lokacije trenutno ni mogoče določiti. Je GPS vklopljen?</string>
+    <string name="navigate">Navodila za pot</string>
+    <string name="no_maps_app">Na telefonu ni aplikacije za zemljevide.</string>
+
+    <!-- Podrobnosti pridelka in naročilo -->
+    <string name="product_details">Pridelek</string>
+    <string name="product_info">Kategorija: %1$s\nPredviden prevzem (žetev): %2$s</string>
+    <string name="product_info_harvested">Kategorija: %1$s\nŽe pobrano (%2$s) – na voljo za prevzem takoj</string>
+    <string name="planned_harvested_value">Predvideno %1$s · pobrano %2$s</string>
+    <string name="availability">Razpoložljivost</string>
+    <string name="preorder">Prednaročilo</string>
+    <string name="order_now_section">Naročilo za prevzem</string>
+    <string name="badge_available_now">● Na voljo takoj</string>
+    <string name="badge_preorder">Prednaročilo · pred žetvijo</string>
+    <string name="section_photo">Fotografija</string>
+    <string name="section_details">Podatki</string>
+    <string name="section_quantity">Količina in žetev</string>
+    <string name="planned">Predvideno</string>
+    <string name="ordered">Naročeno</string>
+    <string name="record_harvest_explain">Če je pridelka manj, kot je bilo naročeno, se najprej zmanjšajo najnovejša naročila in ti kupci so vprašani, ali manjšo količino še želijo. Kar je nad naročili, gre takoj v prodajo.</string>
+    <string name="quantity">Količina</string>
+    <string name="quantity_unit">Količina (%1$s)</string>
+    <string name="note_optional">Opomba za kmeta (neobvezno)</string>
+    <string name="total_value">Skupaj: %1$s</string>
+    <string name="place_preorder">Oddaj prednaročilo</string>
+    <string name="place_order_now">Naroči zdaj</string>
+    <string name="sold_out">Razprodano</string>
+    <string name="confirm_order_title">Potrdi naročilo</string>
+    <string name="confirm_order_msg">%1$s – %2$s\nSkupaj: %3$s\nPredviden prevzem: %4$s\n\nPlačilo ob prevzemu na kmetiji.</string>
+    <string name="confirm_order_now_msg">%1$s – %2$s\nSkupaj: %3$s\nŽe pobrano – prevzameš lahko takoj.\n\nPlačilo ob prevzemu na kmetiji.</string>
+    <string name="order_placed_title">Naročilo oddano</string>
+    <string name="order_placed_msg">Kmet bo naročilo potrdil. O spremembah te obvestimo z obvestilom na telefonu.</string>
+    <string name="product_missing">Pridelek ne obstaja več.</string>
+
+    <!-- Kmetija (pogled kupca) -->
+    <string name="farm">Kmetija</string>
+    <string name="farm_offer">Ponudba kmetije</string>
+    <string name="farm_missing">Kmetije ni mogoče naložiti.</string>
+    <string name="call">Pokliči</string>
+
+    <!-- Naročila -->
+    <string name="filter_active">Aktivna</string>
+    <string name="filter_all">Vsa</string>
+    <string name="no_orders">Ni naročil.</string>
+    <string name="no_orders_buyer">Še nimaš naročil. Poišči pridelke v zavihku Ponudba.</string>
+    <string name="orders_summary">Aktivnih naročil: %1$d · vrednost %2$s</string>
+    <string name="buyer_value">Kupec: %1$s</string>
+    <string name="farm_value">Kmetija: %1$s</string>
+    <string name="order_dates">Oddano %1$s · prevzem %2$s</string>
+    <string name="amount_reduced">%1$s (naročeno %2$s) · %3$s</string>
+    <string name="reduced_info">Zmanjšano s %1$s, ker je bil pridelek manjši od pričakovanega.</string>
+    <string name="waiting_for_buyer">Čakamo, da kupec sprejme manjšo količino.</string>
+    <string name="confirm_status">Spremenim naročilo »%1$s« v stanje »%2$s«?</string>
+    <string name="confirm_accept_reduced">Sprejmeš %1$s izdelka »%2$s« namesto naročenih %3$s?</string>
+    <string name="confirm_decline_reduced">Zavrneš zmanjšano naročilo za »%1$s«? Naročilo bo preklicano, količina pa gre nazaj v prodajo.</string>
+    <string name="action_confirm">Potrdi</string>
+    <string name="action_reject">Zavrni</string>
+    <string name="action_ready">Pripravljeno</string>
+    <string name="action_picked_up">Prevzeto</string>
+    <string name="action_cancel">Prekliči naročilo</string>
+    <string name="action_accept">Sprejmi</string>
+    <string name="action_decline">Zavrni</string>
+
+    <!-- Kmet: pridelki -->
+    <string name="stat_products">v ponudbi</string>
+    <string name="stat_new_orders">novih naročil</string>
+    <string name="stat_value">aktivna naročila</string>
+    <string name="no_my_products">Nimaš še objavljenih pridelkov. Dodaj prvega z gumbom spodaj.</string>
+    <string name="add_product">Dodaj pridelek</string>
+    <string name="new_product">Nov pridelek</string>
+    <string name="edit_product">Uredi pridelek</string>
+    <string name="take_photo">Fotografiraj</string>
+    <string name="from_gallery">Iz galerije</string>
+    <string name="no_camera">Kamera ni na voljo.</string>
+    <string name="product_name">Ime pridelka</string>
+    <string name="category">Kategorija</string>
+    <string name="description">Opis</string>
+    <string name="price_eur">Cena (€)</string>
+    <string name="unit">Enota</string>
+    <string name="total_quantity">Skupna količina za prednaročilo</string>
+    <string name="quantity_for_sale">Količina za prodajo</string>
+    <string name="harvest_date">Predviden datum žetve / prevzema</string>
+    <string name="harvested_date">Datum žetve</string>
+    <string name="already_harvested">Že pobrano – prodaj takoj</string>
+    <string name="already_harvested_hint">Kupci ga lahko naročijo za takojšen prevzem namesto prednaročila.</string>
+    <string name="already_ordered_info">Kupci so že naročili %1$s. Skupne količine ne moreš zmanjšati pod to vrednost – če je bil pridelek manjši, uporabi »Zabeleži žetev«.</string>
+    <string name="harvested_info">Pobrano: %1$s (predvideno %2$s). Že naročeno: %3$s. Kar ostane, je takoj v prodaji.</string>
+    <string name="harvested_info_simple">Pobran pridelek – v prodaji. Že naročeno: %1$s.</string>
+    <string name="publish">Objavi pridelek</string>
+    <string name="product_published">Pridelek je objavljen.</string>
+    <string name="remove_from_offer">Umakni iz ponudbe</string>
+    <string name="remove_confirm">Pridelek ne bo več viden kupcem. Obstoječa naročila ostanejo veljavna.</string>
+
+    <!-- Kmet: beleženje žetve -->
+    <string name="record_harvest">Zabeleži žetev</string>
+    <string name="harvested_quantity_unit">Pobrana količina (%1$s)</string>
+    <string name="confirm_shortfall">Pobral si %1$s manj, kot je bilo naročeno. Najnovejša naročila bodo zmanjšana ali zavrnjena. Nadaljujem?</string>
+    <string name="harvest_recorded_title">Žetev zabeležena</string>
+    <string name="harvest_recorded_ok">Vsa naročila je mogoče izpolniti. %1$s je zdaj v prodaji.</string>
+    <string name="harvest_recorded_short">Manjkalo je %1$s.\nZmanjšana naročila (kupec mora potrditi): %2$d\nZavrnjena naročila (ni ostalo nič): %3$d</string>
+
+    <!-- Kmet: kmetija -->
+    <string name="farm_profile_hint">Te podatke vidijo kupci na strani kmetije in na zemljevidu.</string>
+    <string name="farm_name">Ime kmetije</string>
+    <string name="farm_description">Opis kmetije</string>
+    <string name="address">Naslov</string>
+    <string name="farm_location">Lokacija na zemljevidu</string>
+    <string name="location_value">Lokacija: %1$s</string>
+    <string name="location_not_set">Lokacija ni določena – kmetija ne bo vidna na zemljevidu.</string>
+    <string name="location_recommended">Nasvet: določi lokacijo, da te kupci najdejo na zemljevidu.</string>
+    <string name="use_current_location">Trenutna lokacija</string>
+    <string name="from_address">Iz naslova</string>
+    <string name="address_not_found">Naslova ni bilo mogoče najti.</string>
+
+    <!-- Obvestila -->
+    <string name="channel_orders">Naročila</string>
+    <string name="channel_orders_desc">Nova naročila in spremembe stanja naročil</string>
+    <string name="notif_new_order">Novo naročilo</string>
+    <string name="notif_order_cancelled">Naročilo preklicano</string>
+    <string name="notif_order_cancelled_text">%1$s je preklical naročilo: %2$s, %3$s</string>
+    <string name="notif_reduced_accepted">Zmanjšano naročilo sprejeto</string>
+    <string name="notif_reduced_accepted_text">%1$s še želi %2$s izdelka %3$s</string>
+    <string name="notif_order_reduced">%1$s: manjši pridelek</string>
+    <string name="notif_order_reduced_text">%1$s ti lahko ponudi le %2$s namesto %3$s. Odpri aplikacijo in sprejmi ali zavrni.</string>
+
+    <!-- Ocene -->
+    <string name="rate_farm">Oceni kmetijo</string>
+    <string name="rate_farm_title">Oceni: %1$s</string>
+    <string name="rate_farm_subtitle">Kako si bil zadovoljen z naročilom »%1$s«?</string>
+    <string-array name="rating_labels">
+        <item>Tapni zvezdico</item>
+        <item>Slabo</item>
+        <item>Zadovoljivo</item>
+        <item>Dobro</item>
+        <item>Zelo dobro</item>
+        <item>Odlično!</item>
+    </string-array>
+    <string name="review_comment_hint">Komentar (neobvezno)</string>
+    <string name="review_submit">Pošlji oceno</string>
+    <string name="review_thanks">Hvala za oceno!</string>
+    <string name="your_rating">Tvoja ocena: %1$s</string>
+    <string name="buyer_rating">Ocena kupca: %1$s</string>
+    <string name="rating_value">%1$s (%2$d)</string>
+    <string name="rating_value_long">★ %1$s · ocen: %2$d</string>
+    <string name="rating_none">Še brez ocen</string>
+    <string name="tab_offer">Ponudba</string>
+    <string name="tab_reviews">Ocene (%1$d)</string>
+    <string name="no_reviews">Še ni ocen. Kupci lahko kmetijo ocenijo po prevzemu naročila.</string>
+    <string name="review_meta">%1$s · %2$s</string>
+    <string name="review_product">Naročeno: %1$s</string>
+
+    <!-- Popravek žetve -->
+    <string name="correct_harvest">Popravi žetev</string>
+    <string name="harvest_corrected_title">Žetev popravljena</string>
+    <string name="harvest_restored">Naročil, ki so dobila količino nazaj: %1$d.\n%2$s je zdaj v prodaji.</string>
+
+    <!-- Statistika -->
+    <string name="nav_stats">Statistika</string>
+    <string name="stats_title">Statistika</string>
+    <string name="stat_sold">prevzeto</string>
+    <string name="stat_orders_total">naročil</string>
+    <string name="stat_rating">ocena</string>
+    <string name="sales_by_month">Prodaja po mesecih</string>
+    <string name="sales_by_month_hint">Vrednost naročil, oddanih v zadnjih 6 mesecih</string>
+    <string name="legend_picked_up">Prevzeto</string>
+    <string name="legend_open">Odprta naročila</string>
+    <string name="top_products">Najbolj naročeni pridelki</string>
+    <string name="top_products_hint">Po vrednosti naročil, brez preklicanih in zavrnjenih</string>
+    <string name="top_product_value">%1$s · %2$s</string>
+    <string name="no_stats">Še ni naročil – statistika se prikaže, ko kupci začnejo naročati.</string>
+    <string name="chart_description">Stolpčni graf vrednosti naročil po mesecih</string>
+
+    <!-- Zemljevid -->
+    <string name="map_open_farm">Odpri kmetijo</string>
+    <string name="map_products_count">V ponudbi: %1$d</string>
+    <string name="map_available_now">Na voljo takoj: %1$d</string>
+    <string name="zoom_in">Povečaj</string>
+    <string name="zoom_out">Pomanjšaj</string>
+    <string name="close">Zapri</string>
+
+    <!-- Jezik -->
+    <string name="language">Jezik</string>
+
+    <!-- Stanja naročil -->
+    <string name="status_placed">Oddano</string>
+    <string name="status_confirmed">Potrjeno</string>
+    <string name="status_reduced">Zmanjšano – potreben odgovor</string>
+    <string name="status_ready">Pripravljeno za prevzem</string>
+    <string name="status_picked_up">Prevzeto</string>
+    <string name="status_rejected">Zavrnjeno</string>
+    <string name="status_cancelled">Preklicano</string>
+
+    <!-- Sporočila pri naročilih po manjši žetvi -->
+    <string name="msg_reduced">Pridelek je bil manjši od pričakovanega. Kmet ti lahko ponudi le %1$s namesto %2$s. Ga še želiš?</string>
+    <string name="msg_rejected_shortage">Pridelek je bil manjši od pričakovanega, zato za to naročilo ni ostalo nič. Oprostite!</string>
+    <string name="default_farm_name">Kmetija %1$s</string>
+    <string name="chart_month_desc">%1$s: prevzeto %2$s, odprto %3$s</string>
+
+    <!-- Splošno -->
+    <string name="save">Shrani</string>
+    <string name="saved">Shranjeno.</string>
+    <string name="cancel">Prekliči</string>
+    <string name="yes">Da</string>
+    <string name="no">Ne</string>
+    <string name="ok">V redu</string>
+
+    <!-- Napake -->
+    <string name="err_required">Obvezno polje</string>
+    <string name="err_email">Neveljaven e-poštni naslov</string>
+    <string name="err_password_short">Geslo mora imeti vsaj 6 znakov</string>
+    <string name="err_password_match">Gesli se ne ujemata</string>
+    <string name="err_login">Prijava ni uspela.</string>
+    <string name="err_price">Vnesi veljavno ceno</string>
+    <string name="err_quantity">Vnesi veljavno količino</string>
+    <string name="err_too_much">Na voljo je samo še %1$s.</string>
+    <string name="err_less_than_ordered">Ne more biti manj od že naročenih %1$s.</string>
+    <string name="err_generic">Prišlo je do napake.</string>
+    <string name="err_not_signed_in">Noben uporabnik ni prijavljen.</string>
+    <string name="err_negative_quantity">Količina ne more biti negativna.</string>
+    <string name="err_not_your_product">To ni tvoj pridelek.</string>
+    <string name="err_not_on_offer">Pridelek ni več v ponudbi.</string>
+    <string name="err_order_gone">Naročilo ne obstaja več.</string>
+    <string name="err_not_your_order">To ni tvoje naročilo.</string>
+    <string name="err_farm_gone">Kmetija ne obstaja več.</string>
+    <string name="err_rating_range">Izberi od 1 do 5 zvezdic.</string>
+    <string name="err_rate_after_pickup">Kmetijo lahko oceniš, ko naročilo prevzameš.</string>
+    <string name="err_already_rated">To naročilo si že ocenil.</string>
+    <string name="err_image">Slike ni mogoče prebrati.</string>
+    <string name="err_rules">Dostop zavrnjen. V Firebase konzoli (Firestore Database → Rules) objavi posodobljeni firestore.rules in poskusi znova.</string>
+</resources>
