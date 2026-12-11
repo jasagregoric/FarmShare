@@ -7,7 +7,7 @@
 | **Platforma in orodja** | Android 8.0+ (API 26–35), Kotlin, XML pogledi z ViewBinding, Material Design 3, Firebase (Authentication, Cloud Firestore), osmdroid + CARTO, Android Studio, Gradle |
 | **Različica dokumenta** | 1.0, 11. 12. 2026 |
 
-**PDF:** [docs/SPECIFIKACIJA.pdf](docs/SPECIFIKACIJA.pdf) · **Navodila za zagon:** [docs/NAVODILA.md](docs/NAVODILA.md)
+**PDF:** [docs/SPECIFIKACIJA.pdf](docs/SPECIFIKACIJA.pdf)
 
 ---
 
