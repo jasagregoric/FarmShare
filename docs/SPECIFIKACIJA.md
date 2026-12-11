@@ -2,10 +2,12 @@
 
 | | |
 |---|---|
-| **Člani** | ‹Ime Priimek›, ‹Ime Priimek› |
+| **Člani** | Jaša Gregorič, Gregor Gegič |
 | **Repozitorij** | <https://github.com/jasagregoric/FarmShare> |
 | **Platforma in orodja** | Android 8.0+ (API 26–35), Kotlin, XML pogledi z ViewBinding, Material Design 3, Firebase (Authentication, Cloud Firestore), osmdroid + CARTO, Android Studio, Gradle |
 | **Različica dokumenta** | 1.0, 11. 12. 2026 |
+
+**PDF:** [SPECIFIKACIJA.pdf](SPECIFIKACIJA.pdf) · **Navodila za zagon:** [NAVODILA.md](NAVODILA.md)
 
 ---
 
