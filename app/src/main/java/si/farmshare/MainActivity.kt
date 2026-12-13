@@ -27,11 +27,6 @@ import si.farmshare.util.toast
 import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 
-/**
- * Main screen with bottom navigation. The tabs depend on the role:
- *  - buyer:  Browse, Map, Orders, Profile
- *  - farmer: My products, Orders, Stats, Farm, Profile
- */
 class MainActivity : AppCompatActivity() {
 
     companion object {
@@ -88,7 +83,6 @@ class MainActivity : AppCompatActivity() {
         b.bottomNav.selectedItemId =
             if (selected != 0 && b.bottomNav.menu.findItem(selected) != null) selected
             else b.bottomNav.menu.getItem(0).itemId
-        // Tapping the selected tab again doesn't reload the screen.
         b.bottomNav.setOnItemReselectedListener { }
 
         watcher = OrderWatcher(applicationContext, me).also { it.start() }
@@ -131,7 +125,6 @@ class MainActivity : AppCompatActivity() {
         super.onDestroy()
     }
 
-    /** Called from ProfileFragment. */
     fun logout() {
         watcher?.stop()
         Repo.logout()

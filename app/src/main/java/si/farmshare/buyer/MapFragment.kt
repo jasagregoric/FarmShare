@@ -40,21 +40,9 @@ import si.farmshare.util.visible
 import kotlin.math.log2
 import kotlin.math.max
 
-/**
- * Map of farms. Every farm with at least one product on offer gets a pin;
- * tapping a pin shows a preview card (rating, distance, products) with buttons to
- * open the farm page or get directions. Products can be filtered by category.
- */
 class MapFragment : Fragment() {
 
     companion object {
-        /**
-         * Clean, light basemap (CARTO Voyager, built on OpenStreetMap data).
-         * CARTO needs an API key (?key=...), read from local.properties via BuildConfig.
-         * Attribution is required and shown on the map.
-         * The name is also the on-device cache name; it was changed so tiles cached
-         * before the key was added ("API KEY REQUIRED") are not shown again.
-         */
         private val BASEMAP = object : XYTileSource(
             "CartoVoyagerKey", 0, 20, 256, ".png",
             arrayOf("https://basemaps.cartocdn.com/rastertiles/voyager/"),
@@ -93,14 +81,13 @@ class MapFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         val map = b.map
         map.setTileSource(BASEMAP)
-        map.setTilesScaledToDpi(true) // readable labels on high-density screens
+        map.setTilesScaledToDpi(true)
         map.setMultiTouchControls(true)
         map.zoomController.setVisibility(CustomZoomButtonsController.Visibility.NEVER)
         map.controller.setZoom(8.5)
-        map.controller.setCenter(GeoPoint(46.1, 14.8)) // Slovenia
+        map.controller.setCenter(GeoPoint(46.1, 14.8))
         limitToOneWorld()
 
-        // Tapping the map outside a pin closes the preview.
         map.overlays.add(0, MapEventsOverlay(object : MapEventsReceiver {
             override fun singleTapConfirmedHelper(p: GeoPoint?): Boolean {
                 selectFarm(null)
@@ -123,7 +110,6 @@ class MapFragment : Fragment() {
         b.btnClosePreview.setOnClickListener { selectFarm(null) }
         setupCategories()
 
-        // With the permission already granted, show distances without moving the map.
         if (LocationUtils.hasPermission(requireContext())) showMyLocation(animate = false)
 
         registrations += Repo.listenActiveProducts(
@@ -133,11 +119,6 @@ class MapFragment : Fragment() {
         registrations += Repo.listenFarms { farms = it; showPreview() }
     }
 
-    /**
-     * By default osmdroid repeats the world map, so zooming all the way out shows
-     * several copies side by side. Show the world only once, keep panning inside it
-     * and don't allow zooming out further than one world filling the screen.
-     */
     private fun limitToOneWorld() {
         val map = b.map
         map.isHorizontalMapRepetitionEnabled = false
@@ -145,13 +126,11 @@ class MapFragment : Fragment() {
         map.setScrollableAreaLimitLatitude(TileSystem.MaxLatitude, TileSystem.MinLatitude, 0)
         map.setScrollableAreaLimitLongitude(-180.0, 180.0, 0)
 
-        // The minimum zoom depends on the screen size, so compute it once the map has its size.
         map.addOnFirstLayoutListener { _, _, _, _, _ ->
             val projection = map.projection
-            val worldSize = projection.worldMapSize // world size in pixels at the current zoom
+            val worldSize = projection.worldMapSize
             val viewSize = max(map.width, map.height).toDouble()
             if (worldSize <= 0 || viewSize <= 0) return@addOnFirstLayoutListener
-            // Each zoom level doubles the world size: find the zoom where the world just fills the view.
             val minZoom = projection.zoomLevel + log2(viewSize / worldSize)
             map.minZoomLevel = minZoom
             if (map.zoomLevelDouble < minZoom) map.controller.setZoom(minZoom)
@@ -178,7 +157,6 @@ class MapFragment : Fragment() {
         }
     }
 
-    /** Products in the selected category that have a location, grouped by farm. */
     private fun visibleFarms(): Map<String, List<Product>> = products
         .filter { it.lat != null && it.lng != null }
         .filter { selectedCategory == null || it.category == selectedCategory }
@@ -195,9 +173,9 @@ class MapFragment : Fragment() {
             val first = farmProducts.first()
             farmMarkers[farmId] = Marker(map).apply {
                 position = GeoPoint(first.lat!!, first.lng!!)
-                setAnchor(Marker.ANCHOR_CENTER, 0.94f) // tip of the pin
+                setAnchor(Marker.ANCHOR_CENTER, 0.94f)
                 title = first.farmName
-                infoWindow = null // we show our own preview card instead
+                infoWindow = null
                 setOnMarkerClickListener { marker, _ ->
                     selectFarm(farmId)
                     map.controller.animateTo(marker.position)
@@ -205,7 +183,6 @@ class MapFragment : Fragment() {
                 }
             }
         }
-        // Pins below the "my location" dot and the attribution.
         val insertAt = map.overlays.indexOfFirst { it is CopyrightOverlay || it === myMarker }
             .takeIf { it >= 0 } ?: map.overlays.size
         map.overlays.addAll(insertAt, farmMarkers.values)
@@ -231,7 +208,6 @@ class MapFragment : Fragment() {
                 ctx, if (farmId == selectedFarmId) R.drawable.ic_map_pin_selected else R.drawable.ic_map_pin
             )
         }
-        // The selected pin is drawn on top of the others.
         val selected = farmMarkers[selectedFarmId] ?: return
         val overlays = _b?.map?.overlays ?: return
         val index = overlays.indexOf(selected)
@@ -242,7 +218,6 @@ class MapFragment : Fragment() {
         }
     }
 
-    /** Fills the preview card for the selected farm, or hides it. */
     private fun showPreview() {
         val binding = _b ?: return
         val farmId = selectedFarmId
@@ -305,11 +280,10 @@ class MapFragment : Fragment() {
                 setOnMarkerClickListener { _, _ -> true }
             }
             myMarker = marker
-            // Above the pins, below the attribution.
             val copyright = binding.map.overlays.indexOfFirst { it is CopyrightOverlay }
             if (copyright >= 0) binding.map.overlays.add(copyright, marker) else binding.map.overlays.add(marker)
             if (animate) binding.map.controller.animateTo(point, FOCUS_ZOOM, 800L)
-            showPreview() // the distance may now be known
+            showPreview()
             binding.map.invalidate()
         }
     }

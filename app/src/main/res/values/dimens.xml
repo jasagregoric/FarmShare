@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Spacing and shape tokens – "Premium" design system. Spacing scale: 4/8/12/16/24/32. -->
 <resources>
     <dimen name="space_1">4dp</dimen>
     <dimen name="space_2">8dp</dimen>
@@ -13,7 +12,6 @@
     <dimen name="radius_lg">16dp</dimen>
     <dimen name="radius_xl">24dp</dimen>
 
-    <!-- Minimum touch target (WCAG 2.5.8 / Android guidelines) -->
     <dimen name="touch_target">48dp</dimen>
     <dimen name="button_height">52dp</dimen>
 </resources>

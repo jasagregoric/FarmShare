@@ -21,10 +21,6 @@ import si.farmshare.util.toast
 import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 
-/**
- * Product details and placing an order (buyer). A product that is not harvested yet
- * is pre-ordered; an already harvested one can be ordered for pickup right away.
- */
 class ProductDetailActivity : AppCompatActivity() {
 
     companion object {
@@ -111,7 +107,6 @@ class ProductDetailActivity : AppCompatActivity() {
         updateTotal()
     }
 
-    /** "Farm name · ★ 4.5 (12)" */
     private fun showFarmButton(p: Product) {
         val f = farm
         b.btnFarm.text = if (f != null && f.ratingCount > 0) {

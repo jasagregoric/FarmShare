@@ -18,12 +18,6 @@ import si.farmshare.databinding.ItemOrderBinding
 import si.farmshare.util.Format
 import si.farmshare.util.visible
 
-/**
- * List of orders. The buttons depend on the role and status:
- *  farmer: Placed -> Confirm / Reject, Confirmed -> Ready, Ready -> Picked up
- *  buyer:  Placed or Confirmed -> Cancel order,
- *          Reduced (smaller harvest) -> Accept / Decline
- */
 class OrderAdapter(
     private val farmerMode: Boolean,
     private val onAction: (Order, OrderStatus) -> Unit,
@@ -33,7 +27,6 @@ class OrderAdapter(
 
     inner class VH(val b: ItemOrderBinding) : RecyclerView.ViewHolder(b.root)
 
-    /** A possible status change with its button label. */
     private data class Action(val target: OrderStatus, @StringRes val label: Int)
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) =
@@ -68,10 +61,8 @@ class OrderAdapter(
             note.text = o.note
             note.visible(o.note.isNotBlank())
 
-            // Message about a smaller harvest
             farmerMessage.text = when {
                 status == OrderStatus.REDUCED && farmerMode -> ctx.getString(R.string.waiting_for_buyer)
-                // Written in the reader's language from the order's own numbers.
                 status == OrderStatus.REDUCED -> ctx.getString(
                     R.string.msg_reduced,
                     Format.qty(o.quantity, o.unit), Format.qty(o.originalQuantity ?: o.quantity, o.unit)
@@ -81,7 +72,6 @@ class OrderAdapter(
                 else -> ""
             }
             farmerMessage.visible(farmerMessage.text.isNotBlank())
-            // Orange while something still needs attention, green once the reduced order was settled.
             val attention = status == OrderStatus.REDUCED || status == OrderStatus.REJECTED
             farmerMessage.backgroundTintList = ColorStateList.valueOf(
                 ContextCompat.getColor(ctx, if (attention) R.color.warning_container else R.color.success_container)
@@ -95,7 +85,6 @@ class OrderAdapter(
             btnCall.visible(farmerMode && o.buyerPhone.isNotBlank())
             btnCall.setOnClickListener { onCall(o.buyerPhone) }
 
-            // Possible status changes
             val (primary, secondary) = when {
                 farmerMode && status == OrderStatus.PLACED ->
                     Action(OrderStatus.CONFIRMED, R.string.action_confirm) to Action(OrderStatus.REJECTED, R.string.action_reject)
@@ -112,7 +101,6 @@ class OrderAdapter(
             bindButton(btnPrimary, primary, o)
             bindButton(btnSecondary, secondary, o)
 
-            // Rating: the buyer rates the farm after pickup; both sides then see the stars.
             val rateNow = !farmerMode && o.canBeRated
             if (rateNow) {
                 btnPrimary.visible(true)

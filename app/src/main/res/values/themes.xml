@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  "Premium" design system (Apple-inspired): Inter, type scale 12/14/16/18/24/30/36,
-  spacing 4/8/12/16/24/32 (values/dimens.xml), semantic color tokens (values/colors.xml).
--->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <style name="Theme.FarmShare" parent="Theme.Material3.Light">
-        <!-- Color roles -->
         <item name="colorPrimary">@color/primary</item>
         <item name="colorOnPrimary">@color/white</item>
         <item name="colorPrimaryContainer">@color/primary_container_strong</item>
@@ -30,7 +25,6 @@
         <item name="android:textColorPrimary">@color/text_primary</item>
         <item name="android:textColorSecondary">@color/text_secondary</item>
 
-        <!-- Typography: Inter everywhere -->
         <item name="android:fontFamily">@font/inter_regular</item>
         <item name="fontFamily">@font/inter_regular</item>
         <item name="android:textFontWeight">400</item>
@@ -48,18 +42,14 @@
         <item name="textAppearanceLabelMedium">@style/TextAppearance.FarmShare.LabelMedium</item>
         <item name="textAppearanceLabelSmall">@style/TextAppearance.FarmShare.LabelSmall</item>
 
-        <!-- Android 15 forces edge-to-edge for targetSdk 35, which put content behind the
-             status bar and the top bar. Keep the classic layout (content below the bars). -->
         <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
 
-        <!-- Light status bar that blends into the top bar -->
         <item name="android:statusBarColor">@color/background</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:navigationBarColor">@color/surface</item>
         <item name="android:windowLightNavigationBar">true</item>
         <item name="actionBarStyle">@style/FarmShare.ActionBar</item>
 
-        <!-- Component defaults -->
         <item name="materialButtonStyle">@style/FarmShare.Button</item>
         <item name="materialButtonOutlinedStyle">@style/FarmShare.Button.Outlined</item>
         <item name="borderlessButtonStyle">@style/FarmShare.Button.Text</item>
@@ -75,8 +65,6 @@
         <item name="windowNoTitle">true</item>
     </style>
 
-    <!-- ===================================================== Typography -->
-    <!-- Scale 12/14/16/18/24/30/36 · weights: 400 body, 500 labels, 600 titles, 700 headlines -->
     <style name="TextAppearance.FarmShare.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
         <item name="android:fontFamily">@font/inter_bold</item>
         <item name="fontFamily">@font/inter_bold</item>
@@ -181,7 +169,6 @@
         <item name="android:textFontWeight">500</item>
     </style>
 
-    <!-- ===================================================== Top bar -->
     <style name="FarmShare.ActionBar" parent="Widget.Material3.ActionBar.Solid">
         <item name="background">@color/background</item>
         <item name="elevation">0dp</item>
@@ -192,8 +179,6 @@
         <item name="android:textColor">@color/text_primary</item>
     </style>
 
-    <!-- ===================================================== Buttons -->
-    <!-- Rounded rectangles (12dp), 48dp touch target, 2dp focus ring for keyboard users. -->
     <style name="FarmShare.Button" parent="Widget.Material3.Button">
         <item name="cornerRadius">@dimen/radius_md</item>
         <item name="android:minHeight">@dimen/touch_target</item>
@@ -244,8 +229,6 @@
         <item name="android:textFontWeight">600</item>
     </style>
 
-    <!-- ===================================================== Surfaces -->
-    <!-- Cards: white, 16dp corners, hairline outline; the outline turns blue when focused. -->
     <style name="FarmShare.Card" parent="Widget.Material3.CardView.Outlined">
         <item name="cardBackgroundColor">@color/surface</item>
         <item name="cardCornerRadius">@dimen/radius_lg</item>
@@ -311,7 +294,6 @@
         <item name="cornerSize">@dimen/radius_md</item>
     </style>
 
-    <!-- Filter chips: white, blue when selected -->
     <style name="FarmShare.Chip" parent="Widget.Material3.Chip.Filter">
         <item name="chipBackgroundColor">@color/chip_bg</item>
         <item name="chipStrokeColor">@color/chip_stroke</item>
@@ -323,7 +305,6 @@
         <item name="android:textFontWeight">600</item>
     </style>
 
-    <!-- Text fields: 12dp corners on a white fill, 2dp blue outline when focused -->
     <style name="FarmShare.Input" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="boxBackgroundColor">@color/surface</item>
         <item name="boxStrokeColor">@color/input_stroke</item>
@@ -358,7 +339,6 @@
         <item name="boxCornerRadiusBottomEnd">@dimen/radius_md</item>
     </style>
 
-    <!-- ===================================================== Text styles -->
     <style name="FarmShare.Section" parent="TextAppearance.FarmShare.TitleMedium">
         <item name="android:textColor">@color/text_primary</item>
     </style>
@@ -367,7 +347,6 @@
         <item name="android:textColor">@color/text_secondary</item>
     </style>
 
-    <!-- Small rounded label; light container color via backgroundTint + dark text (≥ 5:1). -->
     <style name="FarmShare.Badge" parent="">
         <item name="android:background">@drawable/bg_pill</item>
         <item name="android:paddingStart">@dimen/space_2</item>
@@ -377,7 +356,6 @@
         <item name="android:textAppearance">@style/TextAppearance.FarmShare.LabelMedium</item>
     </style>
 
-    <!-- Tinted info box (messages, harvest state ...) -->
     <style name="FarmShare.InfoBox" parent="">
         <item name="android:background">@drawable/bg_box</item>
         <item name="android:padding">@dimen/space_3</item>

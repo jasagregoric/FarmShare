@@ -18,7 +18,6 @@ import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 import java.util.Locale
 
-/** Farm details, including the location (GPS or from the address) that buyers see on the map. */
 class FarmProfileFragment : Fragment() {
 
     private var _b: FragmentFarmProfileBinding? = null

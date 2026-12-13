@@ -19,12 +19,6 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow
 
-/**
- * A small stacked bar chart: one bar per month, the bottom segment is the value of
- * picked-up orders and the top segment the value of still open orders.
- * Tapping a bar shows its values in a tooltip (the latest month is selected at first).
- * Drawn on a Canvas so the app doesn't need a chart library.
- */
 class MonthlyBarChartView @JvmOverloads constructor(
     context: Context, attrs: AttributeSet? = null
 ) : View(context, attrs) {
@@ -83,13 +77,12 @@ class MonthlyBarChartView @JvmOverloads constructor(
 
         val maxValue = niceMax(months.maxOf { it.total })
         val left = axisText.measureText(Format.priceWhole(maxValue)) + dp(10f)
-        val top = dp(64f)                 // room for the tooltip
-        val bottom = height - dp(26f)     // room for the month labels
+        val top = dp(64f)
+        val bottom = height - dp(26f)
         val chartH = bottom - top
         val slot = (width - left) / months.size
         val barW = min(dp(32f), slot * 0.5f)
 
-        // Recessive grid: baseline + 2 lines, labelled on the left.
         for (i in 0..2) {
             val v = maxValue * i / 2
             val y = bottom - chartH * (v / maxValue).toFloat()
@@ -97,8 +90,8 @@ class MonthlyBarChartView @JvmOverloads constructor(
             canvas.drawText(Format.priceWhole(v), 0f, y + axisText.textSize / 3, axisText)
         }
 
-        val gap = dp(2f)     // surface gap between the stacked segments
-        val radius = dp(4f)  // rounded data end; the baseline end stays square
+        val gap = dp(2f)
+        val radius = dp(4f)
         months.forEachIndexed { i, m ->
             val cx = left + slot * i + slot / 2
             val x0 = cx - barW / 2
@@ -116,14 +109,12 @@ class MonthlyBarChartView @JvmOverloads constructor(
             monthText.isFakeBoldText = i == selected
             monthText.color = color(if (i == selected) R.color.text_primary else R.color.text_secondary)
             canvas.drawText(m.label, cx, height - dp(8f), monthText)
-            // Touch target: the whole column, much bigger than the bar.
             barRects += RectF(left + slot * i, 0f, left + slot * (i + 1), height.toFloat())
         }
 
         months.getOrNull(selected)?.let { drawTooltip(canvas, it, left + slot * selected + slot / 2, left) }
     }
 
-    /** Bar with rounded top corners only (anchored to the baseline). */
     private fun drawBar(canvas: Canvas, x0: Float, y0: Float, x1: Float, y1: Float, r: Float, paint: Paint) {
         val rr = min(r, (y1 - y0) / 2)
         path.reset()
@@ -148,7 +139,6 @@ class MonthlyBarChartView @JvmOverloads constructor(
         canvas.drawText(title, x + pad, y, tipTitle)
         lines.forEachIndexed { i, line ->
             y += lineH
-            // The colored dot identifies the series; the text itself stays in the tooltip's text color.
             val dot = "● "
             val dotPaint = Paint(tipText).apply { color = (if (i == 0) donePaint else openPaint).color }
             canvas.drawText(dot, x + pad, y, dotPaint)
@@ -170,10 +160,6 @@ class MonthlyBarChartView @JvmOverloads constructor(
         return super.onTouchEvent(event)
     }
 
-    /**
-     * Rounds the axis maximum up to 2, 4, 6, 8 or 10 × 10^n (at least 10), so both the
-     * maximum and the half-way grid line are whole euros.
-     */
     private fun niceMax(value: Double): Double {
         if (value <= 10) return 10.0
         val magnitude = 10.0.pow(floor(log10(value)))

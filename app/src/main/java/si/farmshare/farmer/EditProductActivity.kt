@@ -34,16 +34,6 @@ import si.farmshare.util.visible
 import java.io.File
 import java.util.Date
 
-/**
- * Publishing a new product or editing an existing one (farmer).
- * The farmer takes the product photo with the phone camera or picks it from the gallery.
- *
- * A new product can be published as "already harvested" – then it is on sale
- * right away instead of as a pre-order. For a pre-order product the farmer
- * later records the actual harvest ("Record harvest"); if it is smaller than
- * what was ordered, the most recent orders are reduced and those buyers are asked
- * whether they still want the smaller quantity.
- */
 class EditProductActivity : AppCompatActivity() {
 
     companion object {
@@ -63,17 +53,14 @@ class EditProductActivity : AppCompatActivity() {
     private var harvestMillis: Long? = null
     private var photoUri: Uri? = null
 
-    /** Whether the product is (or will be published as) already harvested. */
     private val isHarvested: Boolean
         get() = existing?.harvested ?: b.switchHarvested.isChecked
 
-    /** Taking a photo with the camera – the image is saved to a temporary file (FileProvider). */
     private val takePicture = registerForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
         val uri = photoUri
         if (ok && uri != null) loadImage(uri)
     }
 
-    /** Picking an image from the gallery (Photo Picker, needs no permissions). */
     private val pickImage = registerForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         if (uri != null) loadImage(uri)
     }
@@ -87,7 +74,6 @@ class EditProductActivity : AppCompatActivity() {
         productId = intent.getStringExtra(EXTRA_ID)
         setTitle(if (productId == null) R.string.new_product else R.string.edit_product)
 
-        // Dropdowns show translated names; the stored values stay the same keys.
         b.inputCategory.setSimpleItems(Categories.all.map(Categories::label).toTypedArray())
         b.inputUnit.setSimpleItems(Units.all.map(Units::label).toTypedArray())
         b.inputUnit.setText(Units.label(Units.all.first()), false)
@@ -102,7 +88,6 @@ class EditProductActivity : AppCompatActivity() {
         b.btnHarvest.setOnClickListener { showRecordHarvest() }
         b.switchHarvested.setOnCheckedChangeListener { _, checked ->
             if (checked) {
-                // A harvested product can't have a harvest date in the future.
                 val today = MaterialDatePicker.todayInUtcMilliseconds()
                 if (harvestMillis == null || harvestMillis!! > today) {
                     harvestMillis = today
@@ -115,7 +100,6 @@ class EditProductActivity : AppCompatActivity() {
 
         if (savedInstanceState != null) {
             photoUri = savedInstanceState.getString(KEY_PHOTO_URI)?.let(Uri::parse)
-            // The image is too big for a Bundle, so it is kept in a temporary file.
             if (savedInstanceState.getBoolean(KEY_IMAGE)) imageBase64 = stateFile().readTextOrEmpty()
             harvestMillis = savedInstanceState.getLong(KEY_HARVEST, 0L).takeIf { it > 0 }
             ImageUtils.show(b.image, imageBase64)
@@ -134,7 +118,6 @@ class EditProductActivity : AppCompatActivity() {
     private fun loadProduct(id: String, restoring: Boolean) {
         b.btnDelete.visible(true)
         b.btnSave.setText(R.string.save)
-        // An existing product's harvest state is changed with "Record harvest", not with the switch.
         b.harvestedRow.visible(false)
         setLoading(true)
         lifecycleScope.launch {
@@ -142,7 +125,7 @@ class EditProductActivity : AppCompatActivity() {
                 val p = Repo.getProduct(id) ?: return@launch finish()
                 existing = p
                 showProductState(p)
-                if (restoring) return@launch // Android already restored the fields
+                if (restoring) return@launch
                 b.inputName.setText(p.name)
                 b.inputCategory.setText(Categories.label(p.category), false)
                 b.inputDescription.setText(p.description)
@@ -175,7 +158,6 @@ class EditProductActivity : AppCompatActivity() {
         b.orderedInfo.backgroundTintList = ColorStateList.valueOf(
             getColor(if (p.harvested) R.color.success_container else R.color.surface_variant)
         )
-        // Pre-order product: record the harvest. Harvest already recorded: it can be corrected (typo etc.).
         val correcting = isCorrection(p)
         b.btnHarvest.visible(!p.harvested || correcting)
         b.btnHarvest.setText(if (correcting) R.string.correct_harvest else R.string.record_harvest)
@@ -210,7 +192,6 @@ class EditProductActivity : AppCompatActivity() {
 
     private fun pickDate() {
         val harvested = isHarvested
-        // Pre-order: harvest is in the future. Already harvested: harvest date is today or earlier.
         val validator = if (harvested) DateValidatorPointBackward.now() else DateValidatorPointForward.now()
         val picker = MaterialDatePicker.Builder.datePicker()
             .setTitleText(if (harvested) R.string.harvested_date else R.string.harvest_date)
@@ -260,7 +241,6 @@ class EditProductActivity : AppCompatActivity() {
                     totalQuantity = quantity,
                     harvestDate = Timestamp(Date(harvest)),
                     imageBase64 = imageBase64,
-                    // Only set when creating; an existing product changes state via "Record harvest".
                     harvested = if (productId == null) b.switchHarvested.isChecked else null
                 )
                 toast(getString(if (productId == null) R.string.product_published else R.string.saved))
@@ -272,9 +252,6 @@ class EditProductActivity : AppCompatActivity() {
         }
     }
 
-    // ---------------------------------------------------------------- Record harvest
-
-    /** The harvest was recorded with "Record harvest" (not published as already harvested). */
     private fun isCorrection(p: Product) = p.harvested && p.plannedQuantity != null
 
     private fun showRecordHarvest() {
@@ -291,7 +268,7 @@ class EditProductActivity : AppCompatActivity() {
             .setTitle("$title – ${p.name}")
             .setIcon(R.drawable.ic_eco)
             .setView(d.root)
-            .setPositiveButton(R.string.save, null) // set below so an invalid entry doesn't close the dialog
+            .setPositiveButton(R.string.save, null)
             .setNegativeButton(R.string.cancel, null)
             .show()
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {

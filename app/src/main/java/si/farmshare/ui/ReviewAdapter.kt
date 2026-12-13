@@ -11,7 +11,6 @@ import si.farmshare.databinding.ItemReviewBinding
 import si.farmshare.util.Format
 import si.farmshare.util.visible
 
-/** Buyers' reviews of a farm (shown on the farm page). */
 class ReviewAdapter : ListAdapter<Review, ReviewAdapter.VH>(DIFF) {
 
     inner class VH(val b: ItemReviewBinding) : RecyclerView.ViewHolder(b.root)
