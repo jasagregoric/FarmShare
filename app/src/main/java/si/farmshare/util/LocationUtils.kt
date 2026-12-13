@@ -24,7 +24,6 @@ object LocationUtils {
     fun hasPermission(context: Context): Boolean =
         PERMISSIONS.any { ContextCompat.checkSelfPermission(context, it) == PackageManager.PERMISSION_GRANTED }
 
-    /** Current device location (GPS/network), or null if there is no permission or no location. */
     @SuppressLint("MissingPermission")
     suspend fun current(context: Context): Location? {
         if (!hasPermission(context)) return null
@@ -37,7 +36,6 @@ object LocationUtils {
         }
     }
 
-    /** Converts an address to coordinates (on-device Geocoder). */
     @Suppress("DEPRECATION")
     suspend fun geocode(context: Context, address: String): Pair<Double, Double>? = withContext(Dispatchers.IO) {
         if (!Geocoder.isPresent()) return@withContext null

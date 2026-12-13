@@ -19,7 +19,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.FarmShare">
 
-        <!-- Inter (Google Fonts) is downloaded by Google Play services when the app starts. -->
         <meta-data
             android:name="preloaded_fonts"
             android:resource="@array/preloaded_fonts" />
@@ -48,7 +47,6 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/file_paths" />
         </provider>
-        <!-- Stores the app language chosen in the app on Android 12 and older (per-app languages). -->
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
             android:enabled="false"

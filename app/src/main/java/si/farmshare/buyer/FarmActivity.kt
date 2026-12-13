@@ -19,7 +19,6 @@ import si.farmshare.util.toast
 import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 
-/** Farm page: details and rating, call, directions to the farm, its offer and buyers' reviews. */
 class FarmActivity : AppCompatActivity() {
 
     companion object {
@@ -57,7 +56,6 @@ class FarmActivity : AppCompatActivity() {
             b.tabReviews.text = getString(R.string.tab_reviews, reviewCount)
             showTab()
         }, onError)
-        // Listen to the farm so a new rating shows up right away.
         registrations += Repo.listenFarm(farmId) { farm ->
             if (farm == null) toast(getString(R.string.farm_missing)) else showFarm(farm)
         }
@@ -90,7 +88,6 @@ class FarmActivity : AppCompatActivity() {
 
         b.btnNavigate.visible(farm.hasLocation)
         b.btnNavigate.setOnClickListener {
-            // Opens an external maps app (Google Maps etc.).
             val uri = Uri.parse("geo:${farm.lat},${farm.lng}?q=${farm.lat},${farm.lng}(${Uri.encode(farm.name)})")
             try {
                 startActivity(Intent(Intent.ACTION_VIEW, uri))

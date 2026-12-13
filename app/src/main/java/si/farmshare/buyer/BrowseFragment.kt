@@ -25,7 +25,6 @@ import si.farmshare.util.toast
 import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 
-/** Offer from all farms: search, category filter and sorting by distance. */
 class BrowseFragment : Fragment() {
 
     private var _b: FragmentBrowseBinding? = null
@@ -65,7 +64,6 @@ class BrowseFragment : Fragment() {
             if (checked && userLocation == null) requestLocation() else render()
         }
 
-        // If location permission is already granted, show distances right away.
         if (LocationUtils.hasPermission(requireContext())) loadLocation()
 
         farmsRegistration = Repo.listenFarms { adapter.farms = it }
@@ -87,7 +85,6 @@ class BrowseFragment : Fragment() {
         val all = listOf(getString(R.string.all)) + Categories.all
         all.forEachIndexed { index, name ->
             val chip = Chip(requireContext()).apply {
-                // Shown translated; filtering uses the stored key.
                 text = if (index == 0) name else Categories.label(name)
                 isCheckable = true
                 isChecked = index == 0

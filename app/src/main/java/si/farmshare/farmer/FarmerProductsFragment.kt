@@ -16,10 +16,6 @@ import si.farmshare.util.toast
 import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 
-/**
- * The farmer's products with a demand overview: number of products on offer,
- * new (not yet confirmed) orders and the total value of active orders.
- */
 class FarmerProductsFragment : Fragment() {
 
     private var _b: FragmentFarmerProductsBinding? = null

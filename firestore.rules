@@ -1,7 +1,5 @@
 rules_version = '2';
 
-// Security rules for Cloud Firestore (FarmShare).
-// In the Firebase console: Firestore Database -> Rules -> paste this content -> Publish.
 service cloud.firestore {
   match /databases/{database}/documents {
 
@@ -9,22 +7,16 @@ service cloud.firestore {
     function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
     function changedKeys() { return request.resource.data.diff(resource.data).affectedKeys(); }
     function changedOnly(keys) { return changedKeys().hasOnly(keys); }
-
-    // Picked-up status, also the old Slovenian value.
     function isPickedUp(status) { return status in ['PICKED_UP', 'PREVZETO']; }
 
-    // Users: any signed-in user can read profiles (the farmer sees the buyer's name), only the owner can edit.
     match /users/{uid} {
       allow read: if signedIn();
       allow create, update: if isOwner(uid);
     }
 
-    // Farms: readable by all signed-in users, editable only by their farmer – except the
-    // rating fields, which only change together with a new review (see /reviews).
     match /farms/{uid} {
       function ratingFields() { return ['ratingSum', 'ratingCount', 'lastReviewId']; }
 
-      // A buyer adds exactly one rating, created in the same transaction as the review it belongs to.
       function isNewRating(farmId) {
         let reviewId = request.resource.data.lastReviewId;
         let review = getAfter(/databases/$(database)/documents/reviews/$(reviewId)).data;
@@ -42,8 +34,6 @@ service cloud.firestore {
       allow update: if (isOwner(uid) && !changedKeys().hasAny(ratingFields())) || isNewRating(uid);
     }
 
-    // Products: the farmer edits their own; a buyer may (in an order transaction)
-    // change only the orderedQuantity field.
     match /products/{productId} {
       allow read: if signedIn();
       allow create: if signedIn() && request.resource.data.farmId == request.auth.uid;
@@ -54,9 +44,6 @@ service cloud.firestore {
       allow delete: if signedIn() && resource.data.farmId == request.auth.uid;
     }
 
-    // Orders: visible to the buyer and the farmer; the buyer creates it.
-    // The buyer may change the status, and rate a picked-up order once.
-    // The farmer may also change the quantity when recording or correcting a harvest.
     match /orders/{orderId} {
       allow read: if signedIn() &&
         (resource.data.buyerId == request.auth.uid || resource.data.farmId == request.auth.uid);
@@ -72,8 +59,6 @@ service cloud.firestore {
       );
     }
 
-    // Reviews: ID = order ID, so every order can be reviewed only once, and only by its
-    // buyer after pickup. Reviews can't be edited or deleted (the farm's average depends on them).
     match /reviews/{orderId} {
       function order() { return get(/databases/$(database)/documents/orders/$(orderId)).data; }
 

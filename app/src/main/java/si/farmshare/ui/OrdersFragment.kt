@@ -24,7 +24,6 @@ import si.farmshare.util.toast
 import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 
-/** List of orders – "My orders" for a buyer, "Received orders" for a farmer. */
 class OrdersFragment : Fragment() {
 
     companion object {
@@ -69,7 +68,6 @@ class OrdersFragment : Fragment() {
     private fun render() {
         val binding = _b ?: return
         val onlyActive = binding.filterGroup.checkedChipId == R.id.chipActive
-        // "Active" also keeps picked-up orders the buyer hasn't rated yet, so the rating isn't forgotten.
         val shown = if (onlyActive) allOrders.filter { it.statusEnum.isActive || (!farmerMode && it.canBeRated) } else allOrders
         adapter.submitList(shown)
         binding.empty.visible(shown.isEmpty())
@@ -98,7 +96,6 @@ class OrdersFragment : Fragment() {
             .show()
     }
 
-    /** Star rating (1–5) and an optional comment for the farm of a picked-up order. */
     private fun showRateDialog(order: Order) {
         val d = DialogRateFarmBinding.inflate(layoutInflater)
         val labels = resources.getStringArray(R.array.rating_labels)
@@ -111,7 +108,7 @@ class OrdersFragment : Fragment() {
         val dialog = MaterialAlertDialogBuilder(requireContext())
             .setTitle(getString(R.string.rate_farm_title, order.farmName))
             .setView(d.root)
-            .setPositiveButton(R.string.review_submit, null) // set below so the dialog stays open without stars
+            .setPositiveButton(R.string.review_submit, null)
             .setNegativeButton(R.string.cancel, null)
             .show()
         dialog.getButton(androidx.appcompat.app.AlertDialog.BUTTON_POSITIVE).setOnClickListener {

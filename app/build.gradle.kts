@@ -1,6 +1,5 @@
 import java.util.Properties
 
-// Secrets that must not be committed (e.g. the map API key) are read from local.properties.
 val localProps = Properties().apply {
     val file = rootProject.file("local.properties")
     if (file.exists()) file.inputStream().use { load(it) }
@@ -23,7 +22,6 @@ android {
         versionCode = 1
         versionName = "1.0"
 
-        // CARTO basemaps key for the map tiles: add "carto.apiKey=..." to local.properties.
         buildConfigField("String", "CARTO_API_KEY", "\"${localProps.getProperty("carto.apiKey", "")}\"")
     }
 
@@ -56,13 +54,11 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.exifinterface:exifinterface:1.3.7")
 
-    // Firebase: authentication, Firestore database
     implementation(platform("com.google.firebase:firebase-bom:33.7.0"))
     implementation("com.google.firebase:firebase-auth")
     implementation("com.google.firebase:firebase-firestore")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0")
 
-    // Location (GPS) and map (OpenStreetMap, no API key needed)
     implementation("com.google.android.gms:play-services-location:21.3.0")
     implementation("org.osmdroid:osmdroid-android:6.1.20")
 }

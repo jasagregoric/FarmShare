@@ -20,11 +20,6 @@ import si.farmshare.util.userMessage
 import si.farmshare.util.visible
 import java.util.Calendar
 
-/**
- * Farmer statistics: headline numbers, the value of orders per month (last 6 months,
- * picked up vs. still open) and the most ordered products.
- * Everything is computed on the device from the farm's orders.
- */
 class StatsFragment : Fragment() {
 
     companion object {
@@ -49,7 +44,6 @@ class StatsFragment : Fragment() {
 
     private fun showOrders(all: List<Order>) {
         val binding = _b ?: return
-        // Cancelled and rejected orders were never sold, so they don't count.
         val orders = all.filter { it.statusEnum != OrderStatus.CANCELLED && it.statusEnum != OrderStatus.REJECTED }
         val pickedUp = orders.filter { it.statusEnum == OrderStatus.PICKED_UP }
 
@@ -63,7 +57,6 @@ class StatsFragment : Fragment() {
         showTopProducts(orders)
     }
 
-    /** Last [MONTHS] months (oldest first) by the month the order was placed. */
     private fun monthlyTotals(orders: List<Order>): List<MonthlyBarChartView.Month> {
         val cal = Calendar.getInstance()
         fun key(c: Calendar) = c.get(Calendar.YEAR) * 12 + c.get(Calendar.MONTH)
@@ -84,7 +77,6 @@ class StatsFragment : Fragment() {
         }
     }
 
-    /** Top products by order value; the bar length is relative to the best one. */
     private fun showTopProducts(orders: List<Order>) {
         val binding = _b ?: return
         data class Total(val name: String, val unit: String, val quantity: Double, val value: Double)

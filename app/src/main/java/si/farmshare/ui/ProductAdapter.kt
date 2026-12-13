@@ -16,23 +16,17 @@ import si.farmshare.databinding.ItemProductBinding
 import si.farmshare.util.Format
 import si.farmshare.util.ImageUtils
 
-/**
- * List of products – used for the buyer (browse, farm page) and for the farmer (my products).
- * Each product shows how much has already been ordered and how much is still available.
- */
 class ProductAdapter(
     private val showFarm: Boolean = true,
     private val onClick: (Product) -> Unit
 ) : ListAdapter<Product, ProductAdapter.VH>(DIFF) {
 
-    /** Farms by ID, used to show each farm's average rating next to its name. */
     var farms: Map<String, Farm> = emptyMap()
         set(value) {
             field = value
             notifyItemRangeChanged(0, itemCount)
         }
 
-    /** The user's location, used to show the distance to the farm. */
     var userLocation: Location? = null
         set(value) {
             field = value
@@ -51,7 +45,6 @@ class ProductAdapter(
             name.text = p.name
             price.text = ctx.getString(R.string.price_per_unit, Format.price(p.price), Format.unit(p.unit))
 
-            // "Farm name · ★ 4.5 (12) · 3.2 km"
             farm.text = if (!showFarm) Categories.label(p.category) else {
                 val parts = mutableListOf(p.farmName)
                 farms[p.farmId]?.takeIf { it.ratingCount > 0 }?.let {
@@ -64,7 +57,6 @@ class ProductAdapter(
                 if (p.harvested) R.string.available_now_value else R.string.harvest_date_value,
                 Format.date(p.harvestDate)
             )
-            // Badge: green "Available now" for harvested products, neutral for pre-orders.
             harvest.setTextColor(
                 ContextCompat.getColor(ctx, if (p.harvested) R.color.success_text else R.color.text_secondary)
             )

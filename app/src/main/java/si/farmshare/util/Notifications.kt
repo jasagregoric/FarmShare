@@ -57,20 +57,10 @@ object Notifications {
         try {
             NotificationManagerCompat.from(context).notify(id, notification)
         } catch (e: SecurityException) {
-            // the user revoked the notification permission
         }
     }
 }
 
-/**
- * Listens for order changes in Firestore and shows a notification on the phone:
- *  - farmer: a new order, a cancelled order, or a buyer accepting a reduced order,
- *  - buyer: an order status change (confirmed, ready ...) or an order reduced
- *    because of a smaller harvest (the buyer has to accept or decline it).
- *
- * Works while the app is open or in the background. For notifications when the
- * app is closed, see the README (Firebase Cloud Messaging + Cloud Functions).
- */
 class OrderWatcher(private val context: Context, private val user: AppUser) {
 
     private var registration: ListenerRegistration? = null
@@ -81,13 +71,11 @@ class OrderWatcher(private val context: Context, private val user: AppUser) {
         firstSnapshot = true
         registration = Repo.ordersQueryFor(user).addSnapshotListener { snap, e ->
             if (e != null || snap == null) return@addSnapshotListener
-            // The first snapshot contains all existing orders – no notifications for those.
             if (firstSnapshot) {
                 firstSnapshot = false
                 return@addSnapshotListener
             }
             for (change in snap.documentChanges) {
-                // Skip changes the user made on this device.
                 if (change.document.metadata.hasPendingWrites()) continue
                 val order = change.document.toObject(Order::class.java).normalized()
                 handle(change.type, order)
@@ -101,7 +89,6 @@ class OrderWatcher(private val context: Context, private val user: AppUser) {
     }
 
     private fun handle(type: DocumentChange.Type, order: Order) {
-        // Notification texts in the app language (the application context isn't localized on older Androids).
         val context = AppLanguage.localized(context)
         val id = order.id.hashCode()
         val amount = Format.qty(order.quantity, order.unit)
@@ -118,7 +105,6 @@ class OrderWatcher(private val context: Context, private val user: AppUser) {
                         context, id, context.getString(R.string.notif_order_cancelled),
                         context.getString(R.string.notif_order_cancelled_text, order.buyerName, order.productName, amount)
                     )
-                // Only the buyer can move a reduced order to Confirmed.
                 type == DocumentChange.Type.MODIFIED && status == OrderStatus.CONFIRMED && order.wasReduced ->
                     Notifications.show(
                         context, id, context.getString(R.string.notif_reduced_accepted),
@@ -134,7 +120,6 @@ class OrderWatcher(private val context: Context, private val user: AppUser) {
                 )
             )
         } else if (type == DocumentChange.Type.MODIFIED && status != OrderStatus.CANCELLED) {
-            // The buyer cancels orders themselves, so there is no notification for that.
             Notifications.show(
                 context, id, "${order.productName}: ${context.getString(status.labelRes)}",
                 "${order.farmName} · $amount"

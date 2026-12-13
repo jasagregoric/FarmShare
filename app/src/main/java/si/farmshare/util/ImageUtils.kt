@@ -16,11 +16,6 @@ import si.farmshare.R
 import java.io.ByteArrayOutputStream
 import kotlin.math.max
 
-/**
- * Product photos are stored as a downscaled JPEG in Base64 directly in the Firestore document.
- * This way the app doesn't need Firebase Storage (which requires the paid Blaze plan).
- * The image is scaled down to at most 800 px, about 100 KB (the document limit is 1 MB).
- */
 object ImageUtils {
 
     private const val MAX_SIZE = 800
@@ -33,18 +28,15 @@ object ImageUtils {
     suspend fun uriToBase64(context: Context, uri: Uri): String = withContext(Dispatchers.IO) {
         val resolver = context.contentResolver
 
-        // 1. Read only the image size.
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
 
-        // 2. Load a downsampled image.
         var sample = 1
         while (max(bounds.outWidth, bounds.outHeight) / (sample * 2) >= MAX_SIZE) sample *= 2
         val opts = BitmapFactory.Options().apply { inSampleSize = sample }
         var bitmap = resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, opts) }
             ?: throw IllegalStateException(FarmShareApp.strings.getString(R.string.err_image))
 
-        // 3. Fix the orientation (camera photos often have a rotation in EXIF).
         val rotation = resolver.openInputStream(uri)?.use {
             when (ExifInterface(it).getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL)) {
                 ExifInterface.ORIENTATION_ROTATE_90 -> 90f
@@ -54,7 +46,6 @@ object ImageUtils {
             }
         } ?: 0f
 
-        // 4. Scale down to MAX_SIZE and rotate.
         val scale = MAX_SIZE.toFloat() / max(bitmap.width, bitmap.height)
         val matrix = Matrix().apply {
             if (scale < 1f) postScale(scale, scale)
